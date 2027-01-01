@@ -15,6 +15,12 @@
 
 </div>
 
+## Manuscript reproducibility
+
+Use commit [`08577df07d5d2ae57387cf68599caea93b8777e7`](https://github.com/ymb943/geroengine/tree/08577df07d5d2ae57387cf68599caea93b8777e7) for the table checks and primary prediction replay, even if `main` changes.
+
+You can [check five reported tables](#check-the-results) without additional downloads. To [replay the 144 primary predictions](#replay-144-predictions-on-a-cpu), also download `GeroEngine-primary-assets.zip` from [Google Drive downloads](#google-drive-downloads).
+
 ## Graphical abstract
 
 <p align="center">
