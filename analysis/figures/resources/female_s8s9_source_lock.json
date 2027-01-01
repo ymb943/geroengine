@@ -1,0 +1,7 @@
+{
+  "scope": "Current source release: supported prediction workflow. Fingerprints updated for explicitly delivered code; historical result locks and data are not modified.",
+  "sources": {
+    "figures/research_geroengine_figures_manifold.py": "ff52695604d49f75f188ebae92212f1932639738b9f97096c4ae812864985ba8",
+    "model_train/research_geroengine_model_train_female_support.py": "14c5e5d86c8df8b2ea116df068e50baefc529cbab28374e3aa56c425a4a94379"
+  }
+}

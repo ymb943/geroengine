@@ -1,0 +1,51 @@
+{
+  "schema_version": "1",
+  "purpose": "Exact source lineage required to read existing frozen checkpoints with the supported prediction workflow. Contains hashes only, never historical source implementations.",
+  "files": {
+    "model_train/research_geroengine_model_train_female_support.py": {
+      "current_sha256": "9475695f41ee4f2fe7d2f9728765ffd73fda27eb68260d907bd60b199bd94e95",
+      "accepted_recorded_sha256": [
+        "6a9b4c227c4eeb172059807bed4438e553ce74706e3efb7d9baea48682848b76",
+        "14c5e5d86c8df8b2ea116df068e50baefc529cbab28374e3aa56c425a4a94379"
+      ]
+    },
+    "model_train/research_geroengine_model_train_female_run.py": {
+      "current_sha256": "cac7bcc0356ca37b11a4203d0112f912371394acbeb0ec40b93f4fae63a56ce9",
+      "accepted_recorded_sha256": [
+        "b77c4b657104ab46189cb868cd5f96583b5f30da34158c984734fba17d1ef699"
+      ]
+    },
+    "model_train/research_geroengine_model_train_config.py": {
+      "current_sha256": "8858302fb4374365db67769bdc0d23419eb786367e41934fb9e5a289b9abd6d9",
+      "accepted_recorded_sha256": []
+    },
+    "model_train/research_geroengine_model_train_main.py": {
+      "current_sha256": "e3ac101614d4b4fd6478f757fbe0b3944350966567b6d7f3616736527b09018d",
+      "accepted_recorded_sha256": []
+    },
+    "inference/research_geroengine_inference_female_run.py": {
+      "current_sha256": "681348b1a048df170fc50d3e7fbee5bf560440debce6adff1b82aa0539df992a",
+      "accepted_recorded_sha256": [
+        "901bf3e7866f775a917947a89701ace8f55a282bd14c8d80e9b4d38bb45980fb",
+        "d826cbc9bc4e4135f5bd85f918e83e434b036f173a6e2832aea49f9b04b0e34f",
+        "b034c8f9b21850deb19590468685ecbf928a9357e902d4b26bdbb56e3ea4b5b5"
+      ]
+    },
+    "inference/research_geroengine_inference_config.py": {
+      "current_sha256": "1fe0bd249ae1454c7c4289e9c86f123120deab80f556039e9f154695fd882789",
+      "accepted_recorded_sha256": [
+        "3a5ad6c23f98136a4bed90e315fab1911e993ba2c0c2fbfa3ed97b04ad750aab"
+      ]
+    },
+    "inference/research_geroengine_inference_main.py": {
+      "current_sha256": "76792dd2385ea0d47011c7029efc96424951ab6afd56ce866b87cd6bae1e90dc",
+      "accepted_recorded_sha256": [
+        "a997c2a62032eddcb8c359fdd74a7e11c24bbea5e65465ec3a0498342cfa29a8"
+      ]
+    },
+    "model_train/resources/female_source_lock.json": {
+      "current_sha256": "8bc25e165e8d6366433a287552fa24a7ace073383a782691e82474b4d0bb3c21",
+      "accepted_recorded_sha256": []
+    }
+  }
+}

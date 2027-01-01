@@ -1,0 +1,24 @@
+{
+  "scope": "Current source release: supported prediction workflow. Fingerprints updated for explicitly delivered code; historical result locks and data are not modified.",
+  "files": {
+    "figures/research_geroengine_figures_base.py": "45db1023aacc16e5ba690bc3f1a51eb9187592a15fa7031429a932434d9bcee2",
+    "figures/research_geroengine_figures_config.py": "9aac9da92dfecfce225895401f9e8147a9920ba21c70574a3fe51b8df4cc7c21",
+    "figures/research_geroengine_figures_correlation_scatter.py": "fe63a9c0e6ca7ef9f4a5251234ef1bb873ef66b79e0cce4a1aadde5c1b96fa6f",
+    "figures/research_geroengine_figures_female_adapter.py": "00f06fbd63cfab5b9085ca3184d3235de978ac310116481e271350aef3dc5e9e",
+    "figures/research_geroengine_figures_female_adapter_run.py": "1dcf48510ba7b9545a195f6194c20d5c4408c8f322b3fbf8d9ffad6b3b37ca03",
+    "figures/research_geroengine_figures_female_review.py": "a78a815f2d44dbafe2c2b71dead13e249ecab5ca95559044584cb2b393b891de",
+    "figures/research_geroengine_figures_gene_gene_cor.py": "393c16a65d745be34c6c6177ee9c1cf530351347e6b27c7f52698f86e2c37179",
+    "figures/research_geroengine_figures_lfc_variance.py": "2fce1551c88f43709cf66960880bd75d1d530d7d27dde2215f7a60be2dafdffa",
+    "figures/research_geroengine_figures_lib_base.py": "b1fd2bea46e3b0fabceda111b3ecf423fd239a7dffcc067de6bdd785948ecf4e",
+    "figures/research_geroengine_figures_main.py": "7e965fa61182fb30fbc9b500db30323d8f006d4893ff594e9180ec2adb04f8d1",
+    "figures/research_geroengine_figures_manifold.py": "ff52695604d49f75f188ebae92212f1932639738b9f97096c4ae812864985ba8",
+    "figures/research_geroengine_figures_mmd.py": "99448f1d4d8018abba129a4a5babce492c09b0d03524211837720994ed3e696a",
+    "figures/research_geroengine_figures_state_accuracy.py": "603667dfbbc176b508e9a9b42ccf4d070b4b80c3efc5d62a09e824798af4118a",
+    "figures/research_geroengine_figures_trajectory_alignment.py": "d9dfde08d6de923c8cb093301d3ec528498d550847da5697cfa8e11af14d39f0",
+    "figures/research_geroengine_figures_variance.py": "f4d7145507db117f8451cb3f124783a6a443514f475bdde7b0f718e54685fffd",
+    "inference/research_geroengine_inference_female_reference.py": "2ada7fb2102bf9cf14684c543fd6c34110e289ffd90770218ca6ce45640cc3bc",
+    "inference/research_geroengine_inference_female_run.py": "b034c8f9b21850deb19590468685ecbf928a9357e902d4b26bdbb56e3ea4b5b5",
+    "model_train/research_geroengine_model_train_female_support.py": "14c5e5d86c8df8b2ea116df068e50baefc529cbab28374e3aa56c425a4a94379",
+    "research_geroengine_stats.py": "37e047a91ef79f8330f83d254818d3df344b00591009a2ac0fb2d0a0c3167601"
+  }
+}

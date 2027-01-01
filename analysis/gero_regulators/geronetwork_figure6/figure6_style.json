@@ -1,0 +1,51 @@
+{
+  "width_mm": 159.2,
+  "font_directory": null,
+  "show_direction_arrows": true,
+  "show_edge_arrowheads": true,
+  "gene_font_pt": 8.0,
+  "annotation_scale": 1.0,
+  "label_angle_deg": -45,
+  "target_diameter": 35.0,
+  "regulator_scale": 1.0,
+  "inset_diameter": 14.0,
+  "outline_width": 1.0,
+  "colors": {
+    "background": "#FFFFFF",
+    "text": "#1A1A1A",
+    "outline": "#4D4D4D",
+    "regulator": "#C1C1C1",
+    "marked": "#4D4D4D",
+    "up": "#F5B9B4",
+    "down": "#6F81C8"
+  },
+  "links": {
+    "I": {"color": "#279EA4", "width": 2.0, "dash": ""},
+    "II": {"color": "#525252", "width": 2.0, "dash": "17 8"},
+    "III": {"color": "#D66919", "width": 2.0, "dash": "12 5 2.2 5"},
+    "Outside": {"color": "#6356BF", "width": 2.6, "dash": "0.1 6.2", "round_caps": true}
+  },
+  "panels": {
+    "a": {
+      "title": "Microglia",
+      "offset": [0, 0],
+      "title_offset": [0, 0],
+      "row_offsets": {"regulators": [0, 0], "between_rows": [0, 0], "targets": [0, 0]},
+      "group_names": {"I": "Homeostasis-associated", "II": "Cytokine signaling / Jun/Junb", "III": "Inflammatory / MHC", "Outside": "Outside the groups"},
+      "group_key_offsets": {}
+    },
+    "b": {
+      "title": "HSCs",
+      "offset": [0, 0],
+      "title_offset": [0, 0],
+      "row_offsets": {"regulators": [0, 0], "between_rows": [0, 0], "targets": [0, 0]},
+      "group_names": {"I": "Replication-associated", "II": "Jun/Junb", "III": "Inflammatory / myeloid", "Outside": "Outside the groups"},
+      "group_key_offsets": {}
+    }
+  },
+  "node_offsets": {},
+  "label_offsets": {},
+  "legend_offset": [0, 0],
+  "legend_component_offsets": {"size": [0, 0], "marks": [0, 0], "targets": [0, 0]},
+  "canvas": {"left": 0, "top": 0, "width": 1740, "bottom_padding": 10}
+}

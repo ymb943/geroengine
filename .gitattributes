@@ -1,0 +1,12 @@
+/GeroEngine-primary/** -text
+/SHA256SUMS.txt -text
+/docs/primary_scores.csv -text
+/CITATION.cff -text
+/LICENSE -text
+/analysis/** -text
+/SHA256SUMS-all.txt -text
+/docs/** -text
+/geroengine_research_main.py -text
+/README.md -text
+/.gitignore -text
+/.gitattributes -text

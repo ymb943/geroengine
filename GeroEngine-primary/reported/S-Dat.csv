@@ -1,0 +1,135 @@
+Cell_type,Gene,Forward_direction,Consensus_folds,Total_folds,Reverse_direction_aging_axis,Recovery_class
+Microglia,2400001E08Rik,up,12,12,,Forward-only
+Microglia,Anxa5,up,12,12,,Forward-only
+Microglia,Apoe,up,12,12,up,Shared sign-consistent
+Microglia,Cd63,up,12,12,up,Shared sign-consistent
+Microglia,Cd74,up,12,12,,Forward-only
+Microglia,Cd9,up,12,12,up,Shared sign-consistent
+Microglia,Fth1,up,12,12,up,Shared sign-consistent
+Microglia,H2-Ab1,up,12,12,,Forward-only
+Microglia,H2-D1,up,12,12,up,Shared sign-consistent
+Microglia,H2-K1,up,12,12,up,Shared sign-consistent
+Microglia,H2-Q6,up,12,12,,Forward-only
+Microglia,Lyz2,up,12,12,up,Shared sign-consistent
+Microglia,Niacr1,up,12,12,,Forward-only
+Microglia,Npc2,up,12,12,up,Shared sign-consistent
+Microglia,Slamf9,up,12,12,up,Shared sign-consistent
+Microglia,Tnfsf13b,up,12,12,up,Shared sign-consistent
+Microglia,1500010J02Rik,down,12,12,down,Shared sign-consistent
+Microglia,C3ar1,down,12,12,,Forward-only
+Microglia,Dazap2,down,12,12,,Forward-only
+Microglia,Ghitm,down,12,12,,Forward-only
+Microglia,Hbp1,down,12,12,down,Shared sign-consistent
+Microglia,Il13ra1,down,12,12,down,Shared sign-consistent
+Microglia,Jak1,down,12,12,down,Shared sign-consistent
+Microglia,Jun,down,12,12,down,Shared sign-consistent
+Microglia,Junb,down,12,12,down,Shared sign-consistent
+Microglia,Klf6,down,12,12,,Forward-only
+Microglia,Lifr,down,12,12,down,Shared sign-consistent
+Microglia,Lims1,down,12,12,,Forward-only
+Microglia,Mlxip,down,12,12,down,Shared sign-consistent
+Microglia,Ppp2ca,down,12,12,,Forward-only
+Microglia,Prpsap2,down,12,12,down,Shared sign-consistent
+Microglia,Rab31,down,12,12,,Forward-only
+Microglia,Rbm5,down,12,12,,Forward-only
+Microglia,Rgs1,down,12,12,down,Shared sign-consistent
+Microglia,Slc12a9,down,12,12,down,Shared sign-consistent
+Microglia,Slc29a3,down,12,12,,Forward-only
+Microglia,Slc37a2,down,12,12,down,Shared sign-consistent
+Microglia,Slc46a3,down,12,12,,Forward-only
+HSC,6230427J02Rik,up,12,12,,Forward-only
+HSC,Apoe,up,12,12,,Forward-only
+HSC,Capg,up,12,12,up,Shared sign-consistent
+HSC,Car2,up,12,12,up,Shared sign-consistent
+HSC,Cd63,up,12,12,,Forward-only
+HSC,Cd74,up,12,12,,Forward-only
+HSC,Cd9,up,12,12,,Forward-only
+HSC,Dusp1,up,12,12,,Forward-only
+HSC,Egr1,up,12,12,,Forward-only
+HSC,Exosc5,up,12,12,up,Shared sign-consistent
+HSC,Fos,up,12,12,up,Shared sign-consistent
+HSC,H2-Aa,up,12,12,,Forward-only
+HSC,H2-Ab1,up,12,12,,Forward-only
+HSC,H2-Eb1,up,12,12,,Forward-only
+HSC,Ier3,up,12,12,,Forward-only
+HSC,Jun,up,12,12,,Forward-only
+HSC,Junb,up,12,12,,Forward-only
+HSC,Nfkbia,up,12,12,,Forward-only
+HSC,Pfn1,up,12,12,up,Shared sign-consistent
+HSC,Prr13,up,12,12,up,Shared sign-consistent
+HSC,Psmd4,up,12,12,,Forward-only
+HSC,Sdsl,up,12,12,up,Shared sign-consistent
+HSC,Spag7,up,12,12,,Forward-only
+HSC,Tmem9,up,12,12,,Forward-only
+HSC,Tsc22d1,up,12,12,,Forward-only
+HSC,Txn2,up,12,12,up,Shared sign-consistent
+HSC,Afap1l1,down,12,12,down,Shared sign-consistent
+HSC,Anxa6,down,12,12,down,Shared sign-consistent
+HSC,Atp13a2,down,12,12,down,Shared sign-consistent
+HSC,Clptm1l,down,12,12,,Forward-only
+HSC,Csnk1a1,down,12,12,,Forward-only
+HSC,Dcaf8,down,12,12,,Forward-only
+HSC,Ddx54,down,12,12,down,Shared sign-consistent
+HSC,Emb,down,12,12,down,Shared sign-consistent
+HSC,Flt3,down,12,12,down,Shared sign-consistent
+HSC,Gaa,down,12,12,down,Shared sign-consistent
+HSC,Gpr97,down,12,12,,Forward-only
+HSC,Hbp1,down,12,12,,Forward-only
+HSC,Hist1h4d,down,12,12,,Forward-only
+HSC,Kdm5a,down,12,12,,Forward-only
+HSC,Kit,down,12,12,,Forward-only
+HSC,Lars2,down,12,12,down,Shared sign-consistent
+HSC,Lrp10,down,12,12,,Forward-only
+HSC,Mcm2,down,12,12,down,Shared sign-consistent
+HSC,Mcm3,down,12,12,down,Shared sign-consistent
+HSC,Mcm5,down,12,12,down,Shared sign-consistent
+HSC,Mcm6,down,12,12,down,Shared sign-consistent
+HSC,Mki67,down,12,12,,Forward-only
+HSC,Mpo,down,12,12,,Forward-only
+HSC,Ogdh,down,12,12,,Forward-only
+HSC,P4hb,down,12,12,down,Shared sign-consistent
+HSC,Pdia4,down,12,12,down,Shared sign-consistent
+HSC,Pold1,down,12,12,down,Shared sign-consistent
+HSC,Rela,down,12,12,,Forward-only
+HSC,Rrm1,down,12,12,,Forward-only
+HSC,Serp1,down,12,12,down,Shared sign-consistent
+HSC,Sun2,down,12,12,down,Shared sign-consistent
+HSC,Tm9sf2,down,12,12,down,Shared sign-consistent
+HSC,Trf,down,12,12,down,Shared sign-consistent
+HSC,Txnip,down,12,12,down,Shared sign-consistent
+HSC,Xab2,down,12,12,down,Shared sign-consistent
+Microglia,Akr1a1,,,,up,Reverse-only
+Microglia,C1qc,,,,up,Reverse-only
+Microglia,Ccdc47,,,,down,Reverse-only
+Microglia,Cd68,,,,up,Reverse-only
+Microglia,Crybb1,,,,up,Reverse-only
+Microglia,Ctsz,,,,up,Reverse-only
+Microglia,Dusp1,,,,down,Reverse-only
+Microglia,Eif5a,,,,up,Reverse-only
+Microglia,Fos,,,,down,Reverse-only
+Microglia,Ftl1,,,,up,Reverse-only
+Microglia,Gltp,,,,up,Reverse-only
+Microglia,Gpr84,,,,up,Reverse-only
+Microglia,H2-DMa,,,,up,Reverse-only
+Microglia,H2-M3,,,,up,Reverse-only
+Microglia,Lgals3bp,,,,up,Reverse-only
+Microglia,Lsp1,,,,up,Reverse-only
+Microglia,Rtp4,,,,up,Reverse-only
+Microglia,Tex261,,,,up,Reverse-only
+Microglia,Tmed9,,,,up,Reverse-only
+Microglia,Tmem100,,,,up,Reverse-only
+HSC,Atp6v1b2,,,,down,Reverse-only
+HSC,Eif5a,,,,up,Reverse-only
+HSC,Ftl1,,,,up,Reverse-only
+HSC,Hmgn2,,,,up,Reverse-only
+HSC,Ifitm2,,,,up,Reverse-only
+HSC,Maged1,,,,down,Reverse-only
+HSC,Mdh2,,,,up,Reverse-only
+HSC,Prelid1,,,,up,Reverse-only
+HSC,Psmb8,,,,up,Reverse-only
+HSC,Slc25a5,,,,up,Reverse-only
+HSC,Stmn1,,,,up,Reverse-only
+HSC,Tuba1c,,,,up,Reverse-only
+HSC,Tuba4a,,,,up,Reverse-only
+HSC,Wdr5,,,,down,Reverse-only
+HSC,Wdr6,,,,down,Reverse-only

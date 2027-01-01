@@ -1,0 +1,47 @@
+{
+  "analysis_contract": "primary_report_v1",
+  "note": "Design registry for figures__paired_contrasts. States the facts the metric CSVs do not carry. The loader checks: keys, no placeholders, contract values (both cell types, 2/5 donors, donor universe, seed 42, clamp True), gene-panel files (exist, gene_names column, unique, declared count, sha256). The loader does NOT check gene-panel ORDER against the checkpoints, the training complement or the clamp of the saved runs: those are author-declared. Set author_review.status to 'reviewed' only after checking them against the model_train / inference run records; the run refuses 'pending'.",
+  "cell_types": [
+    "Microglia",
+    "HSC"
+  ],
+  "primary_young_ids": [
+    "3_8_M",
+    "3_9_M",
+    "3_10_M"
+  ],
+  "primary_older_ids": [
+    "24_58_M",
+    "24_59_M",
+    "24_60_M",
+    "24_61_M"
+  ],
+  "n_test_donors": 2,
+  "n_train_donors": 5,
+  "seed": "42",
+  "clamp": "True",
+  "gene_panel": {
+    "microglia": {
+      "path": "panels/Microglia/gene_names.csv",
+      "expected_n_genes": 3182
+    },
+    "hsc": {
+      "path": "panels/HSC/gene_names.csv",
+      "expected_n_genes": 2908
+    }
+  },
+  "training_complement": "each LOYOPO partition trains on the five primary donors not held out (2 young + 3 older); the held-out pair is absent from fitting, vector estimation and baseline fitting",
+  "reference_policy": "observed target (noised) and VAE-reconstructed target (denoised; the same VAE checkpoint's reconstruction of the observed target, shared by VAE/PCA/ALS within an evaluation)",
+  "source_runs": {
+    "forward": "inference__base 2026_09_06_08_40_25",
+    "reverse": "inference__reverse 2026_09_10_07_33_39",
+    "ood_male": "inference__ood_18male 2026_09_10_00_20_18",
+    "cross_sex": "inference__ood_18female 2026_09_10_00_47_08"
+  },
+  "author_review": {
+    "status": "reviewed",
+    "by": "ymb",
+    "date": "2026_10_04_15_26_02",
+    "checked": "gene_names.csv paths exist and are the panels used by inference__base/reverse/ood runs (same order as the checkpoints); training complement and clamp confirmed in the model_train / inference run records; seed 42 confirmed"
+  }
+}

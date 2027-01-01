@@ -1,0 +1,137 @@
+edge_id,panel,cell_type,regulator,target,target_direction,dorothea_level,group_of_target,group_source,colour,line_type,width,source_node_id,target_node_id,in_published_figure,interaction,regulator_score_for_target_direction,regulator_matched_bh_q_for_target_direction,regulator_tested_for_target_direction,regulator_mark_for_target_direction,production_edge_svg_id,source_width,display_edge_width
+microglia:Creb1>Cd74,a,Microglia,Creb1,Cd74,up,B,III,published figure,#D66919,DASH_DOT,2.0,microglia:Creb1,microglia:Cd74,yes,regulator_to_target,0.012747862790217699,1.0,True,,edge_0001,2.0,2.0
+microglia:Egr1>Cd9,a,Microglia,Egr1,Cd9,up,A,II,published figure,#525252,LONG_DASH,2.0,microglia:Egr1,microglia:Cd9,yes,regulator_to_target,0.03155646487140424,1.0,True,,edge_0002,2.0,2.0
+microglia:Ets1>Cd9,a,Microglia,Ets1,Cd9,up,B,II,published figure,#525252,LONG_DASH,2.0,microglia:Ets1,microglia:Cd9,yes,regulator_to_target,0.02151583267235708,1.0,True,,edge_0003,2.0,2.0
+microglia:Irf1>H2-D1,a,Microglia,Irf1,H2-D1,up,A,III,published figure,#D66919,DASH_DOT,2.0,microglia:Irf1,microglia:H2-D1,yes,regulator_to_target,0.024877448994083378,1.0,True,,edge_0004,2.0,2.0
+microglia:Nfkb1>Cd74,a,Microglia,Nfkb1,Cd74,up,A,III,published figure,#D66919,DASH_DOT,2.0,microglia:Nfkb1,microglia:Cd74,yes,regulator_to_target,0.01555508800819789,1.0,True,,edge_0005,2.0,2.0
+microglia:Rela>Cd74,a,Microglia,Rela,Cd74,up,A,III,published figure,#D66919,DASH_DOT,2.0,microglia:Rela,microglia:Cd74,yes,regulator_to_target,0.027706879439333525,1.0,True,,edge_0006,2.0,2.0
+microglia:Sp1>Apoe,a,Microglia,Sp1,Apoe,up,A,III,added in this round,#D66919,DASH_DOT,2.0,microglia:Sp1,microglia:Apoe,no,regulator_to_target,0.05356603304155005,1.0,True,,edge_0007,2.0,2.0
+microglia:Sp1>Cd9,a,Microglia,Sp1,Cd9,up,A,II,published figure,#525252,LONG_DASH,2.0,microglia:Sp1,microglia:Cd9,no,regulator_to_target,0.05356603304155005,1.0,True,,edge_0008,2.0,2.0
+microglia:Sp1>H2-D1,a,Microglia,Sp1,H2-D1,up,A,III,published figure,#D66919,DASH_DOT,2.0,microglia:Sp1,microglia:H2-D1,no,regulator_to_target,0.05356603304155005,1.0,True,,edge_0009,2.0,2.0
+microglia:Stat1>Apoe,a,Microglia,Stat1,Apoe,up,A,III,added in this round,#D66919,DASH_DOT,2.0,microglia:Stat1,microglia:Apoe,no,regulator_to_target,0.045927927368154015,1.0,True,,edge_0010,2.0,2.0
+microglia:Stat1>Tnfsf13b,a,Microglia,Stat1,Tnfsf13b,up,A,III,added in this round,#D66919,DASH_DOT,2.0,microglia:Stat1,microglia:Tnfsf13b,no,regulator_to_target,0.045927927368154015,1.0,True,,edge_0011,2.0,2.0
+microglia:Ar>Jun,a,Microglia,Ar,Jun,down,A,II,published figure,#525252,LONG_DASH,2.0,microglia:Ar,microglia:Jun,yes,regulator_to_target,0.024827297593180926,1.0,True,,edge_0012,2.0,2.0
+microglia:Ar>Lifr,a,Microglia,Ar,Lifr,down,A,II,published figure,#525252,LONG_DASH,2.0,microglia:Ar,microglia:Lifr,yes,regulator_to_target,0.024827297593180926,1.0,True,,edge_0013,2.0,2.0
+microglia:Creb1>Jun,a,Microglia,Creb1,Jun,down,A,II,published figure,#525252,LONG_DASH,2.0,microglia:Creb1,microglia:Jun,no,regulator_to_target,0.02318630512579224,1.0,True,,edge_0014,2.0,2.0
+microglia:Creb1>Ppp2ca,a,Microglia,Creb1,Ppp2ca,down,A,Outside,outside the groups,#6356BF,DOT,2.4,microglia:Creb1,microglia:Ppp2ca,no,regulator_to_target,0.02318630512579224,1.0,True,,edge_0015,2.4,2.6
+microglia:Ctcf>Slc29a3,a,Microglia,Ctcf,Slc29a3,down,B,I,published figure,#279EA4,SOLID,2.0,microglia:Ctcf,microglia:Slc29a3,yes,regulator_to_target,0.01762772377970807,1.0,True,,edge_0016,2.0,2.0
+microglia:E2f1>Jun,a,Microglia,E2f1,Jun,down,A,II,published figure,#525252,LONG_DASH,2.0,microglia:E2f1,microglia:Jun,yes,regulator_to_target,0.017683350707132388,1.0,True,,edge_0017,2.0,2.0
+microglia:E2f4>Jun,a,Microglia,E2f4,Jun,down,A,II,published figure,#525252,LONG_DASH,2.0,microglia:E2f4,microglia:Jun,yes,regulator_to_target,0.022808602092464877,1.0,True,,edge_0018,2.0,2.0
+microglia:Egr1>Hbp1,a,Microglia,Egr1,Hbp1,down,B,Outside,outside the groups,#6356BF,DOT,2.4,microglia:Egr1,microglia:Hbp1,no,regulator_to_target,0.03200788232506831,1.0,True,,edge_0019,2.4,2.6
+microglia:Egr1>Jun,a,Microglia,Egr1,Jun,down,A,II,published figure,#525252,LONG_DASH,2.0,microglia:Egr1,microglia:Jun,yes,regulator_to_target,0.03200788232506831,1.0,True,,edge_0020,2.0,2.0
+microglia:Elk1>Junb,a,Microglia,Elk1,Junb,down,A,II,published figure,#525252,LONG_DASH,2.0,microglia:Elk1,microglia:Junb,no,regulator_to_target,0.0093681065823259,1.0,True,,edge_0021,2.0,2.0
+microglia:Esr1>Jun,a,Microglia,Esr1,Jun,down,A,II,published figure,#525252,LONG_DASH,2.0,microglia:Esr1,microglia:Jun,yes,regulator_to_target,0.035391665951990066,1.0,True,,edge_0022,2.0,2.0
+microglia:Esr1>Junb,a,Microglia,Esr1,Junb,down,A,II,published figure,#525252,LONG_DASH,2.0,microglia:Esr1,microglia:Junb,yes,regulator_to_target,0.035391665951990066,1.0,True,,edge_0023,2.0,2.0
+microglia:Esr1>Rab31,a,Microglia,Esr1,Rab31,down,B,I,published figure,#279EA4,SOLID,2.0,microglia:Esr1,microglia:Rab31,yes,regulator_to_target,0.035391665951990066,1.0,True,,edge_0024,2.0,2.0
+microglia:Ets1>Jak1,a,Microglia,Ets1,Jak1,down,B,II,added in this round (variant),#525252,LONG_DASH,2.0,microglia:Ets1,microglia:Jak1,no,regulator_to_target,0.031719914372457386,1.0,True,,edge_0025,2.0,2.0
+microglia:Ets1>Jun,a,Microglia,Ets1,Jun,down,B,II,published figure,#525252,LONG_DASH,2.0,microglia:Ets1,microglia:Jun,no,regulator_to_target,0.031719914372457386,1.0,True,,edge_0026,2.0,2.0
+microglia:Ets1>Klf6,a,Microglia,Ets1,Klf6,down,B,Outside,outside the groups,#6356BF,DOT,2.4,microglia:Ets1,microglia:Klf6,no,regulator_to_target,0.031719914372457386,1.0,True,,edge_0027,2.4,2.6
+microglia:Fos>Klf6,a,Microglia,Fos,Klf6,down,B,Outside,outside the groups,#6356BF,DOT,2.4,microglia:Fos,microglia:Klf6,no,regulator_to_target,0.022124589121942654,1.0,True,,edge_0028,2.4,2.6
+microglia:Fos>Lims1,a,Microglia,Fos,Lims1,down,B,Outside,outside the groups,#6356BF,DOT,2.4,microglia:Fos,microglia:Lims1,no,regulator_to_target,0.022124589121942654,1.0,True,,edge_0029,2.4,2.6
+microglia:Foxo3>Hbp1,a,Microglia,Foxo3,Hbp1,down,A,Outside,outside the groups,#6356BF,DOT,2.4,microglia:Foxo3,microglia:Hbp1,no,regulator_to_target,0.016558569090592997,1.0,True,,edge_0030,2.4,2.6
+microglia:Foxo3>Jak1,a,Microglia,Foxo3,Jak1,down,A,II,added in this round (variant),#525252,LONG_DASH,2.0,microglia:Foxo3,microglia:Jak1,no,regulator_to_target,0.016558569090592997,1.0,True,,edge_0031,2.0,2.0
+microglia:Myc>Hbp1,a,Microglia,Myc,Hbp1,down,A,Outside,outside the groups,#6356BF,DOT,2.4,microglia:Myc,microglia:Hbp1,no,regulator_to_target,0.025820962507800773,1.0,True,,edge_0032,2.4,2.6
+microglia:Myc>Jun,a,Microglia,Myc,Jun,down,A,II,published figure,#525252,LONG_DASH,2.0,microglia:Myc,microglia:Jun,no,regulator_to_target,0.025820962507800773,1.0,True,,edge_0033,2.0,2.0
+microglia:Myc>Junb,a,Microglia,Myc,Junb,down,A,II,published figure,#525252,LONG_DASH,2.0,microglia:Myc,microglia:Junb,no,regulator_to_target,0.025820962507800773,1.0,True,,edge_0034,2.0,2.0
+microglia:Nfkb1>Junb,a,Microglia,Nfkb1,Junb,down,A,II,published figure,#525252,LONG_DASH,2.0,microglia:Nfkb1,microglia:Junb,yes,regulator_to_target,0.020018702054534314,1.0,True,,edge_0035,2.0,2.0
+microglia:Sp1>Jun,a,Microglia,Sp1,Jun,down,A,II,published figure,#525252,LONG_DASH,2.0,microglia:Sp1,microglia:Jun,no,regulator_to_target,0.03601291764142279,1.0,True,,edge_0036,2.0,2.0
+microglia:Spi1>Lims1,a,Microglia,Spi1,Lims1,down,B,Outside,outside the groups,#6356BF,DOT,2.4,microglia:Spi1,microglia:Lims1,no,regulator_to_target,0.028806968957896827,1.0,True,,edge_0037,2.4,2.6
+microglia:Spi1>Rab31,a,Microglia,Spi1,Rab31,down,B,I,published figure,#279EA4,SOLID,2.0,microglia:Spi1,microglia:Rab31,yes,regulator_to_target,0.028806968957896827,1.0,True,,edge_0038,2.0,2.0
+microglia:Stat1>Jun,a,Microglia,Stat1,Jun,down,A,II,published figure,#525252,LONG_DASH,2.0,microglia:Stat1,microglia:Jun,no,regulator_to_target,0.031143000472297937,1.0,True,,edge_0039,2.0,2.0
+microglia:Stat1>Junb,a,Microglia,Stat1,Junb,down,A,II,published figure,#525252,LONG_DASH,2.0,microglia:Stat1,microglia:Junb,no,regulator_to_target,0.031143000472297937,1.0,True,,edge_0040,2.0,2.0
+microglia:Stat1>Klf6,a,Microglia,Stat1,Klf6,down,B,Outside,outside the groups,#6356BF,DOT,2.4,microglia:Stat1,microglia:Klf6,no,regulator_to_target,0.031143000472297937,1.0,True,,edge_0041,2.4,2.6
+microglia:Stat1>Lims1,a,Microglia,Stat1,Lims1,down,B,Outside,outside the groups,#6356BF,DOT,2.4,microglia:Stat1,microglia:Lims1,no,regulator_to_target,0.031143000472297937,1.0,True,,edge_0042,2.4,2.6
+microglia:Stat1>Rab31,a,Microglia,Stat1,Rab31,down,B,I,published figure,#279EA4,SOLID,2.0,microglia:Stat1,microglia:Rab31,no,regulator_to_target,0.031143000472297937,1.0,True,,edge_0043,2.0,2.0
+microglia:Tal1>C3ar1,a,Microglia,Tal1,C3ar1,down,A,I,published figure,#279EA4,SOLID,2.0,microglia:Tal1,microglia:C3ar1,yes,regulator_to_target,0.024195203254075762,1.0,True,,edge_0044,2.0,2.0
+microglia:Tal1>Lims1,a,Microglia,Tal1,Lims1,down,B,Outside,outside the groups,#6356BF,DOT,2.4,microglia:Tal1,microglia:Lims1,no,regulator_to_target,0.024195203254075762,1.0,True,,edge_0045,2.4,2.6
+microglia:Tfap2c>Rab31,a,Microglia,Tfap2c,Rab31,down,B,I,published figure,#279EA4,SOLID,2.0,microglia:Tfap2c,microglia:Rab31,yes,regulator_to_target,0.009437133141799506,1.0,True,,edge_0046,2.0,2.0
+hsc:Ar>Jun,b,HSCs,Ar,Jun,up,A,II,published figure,#525252,LONG_DASH,2.0,hsc:Ar,hsc:Jun,yes,regulator_to_target,0.011286387463445808,1.0,True,,edge_0047,2.0,2.0
+hsc:Creb1>Cd74,b,HSCs,Creb1,Cd74,up,B,III,published figure,#D66919,DASH_DOT,2.0,hsc:Creb1,hsc:Cd74,yes,regulator_to_target,0.011487233981607227,0.5431945680543194,True,,edge_0048,2.0,2.0
+hsc:Creb1>Egr1,b,HSCs,Creb1,Egr1,up,A,III,published figure,#D66919,DASH_DOT,2.0,hsc:Creb1,hsc:Egr1,yes,regulator_to_target,0.011487233981607227,0.5431945680543194,True,,edge_0049,2.0,2.0
+hsc:Creb1>Fos,b,HSCs,Creb1,Fos,up,A,II,published figure,#525252,LONG_DASH,2.0,hsc:Creb1,hsc:Fos,yes,regulator_to_target,0.011487233981607227,0.5431945680543194,True,,edge_0050,2.0,2.0
+hsc:Creb1>Jun,b,HSCs,Creb1,Jun,up,A,II,published figure,#525252,LONG_DASH,2.0,hsc:Creb1,hsc:Jun,yes,regulator_to_target,0.011487233981607227,0.5431945680543194,True,,edge_0051,2.0,2.0
+hsc:E2f1>Dusp1,b,HSCs,E2f1,Dusp1,up,A,II,published figure,#525252,LONG_DASH,2.0,hsc:E2f1,hsc:Dusp1,yes,regulator_to_target,0.021681061309390768,1.0,True,,edge_0052,2.0,2.0
+hsc:E2f1>Ier3,b,HSCs,E2f1,Ier3,up,A,III,published figure,#D66919,DASH_DOT,2.0,hsc:E2f1,hsc:Ier3,yes,regulator_to_target,0.021681061309390768,1.0,True,,edge_0053,2.0,2.0
+hsc:E2f1>Jun,b,HSCs,E2f1,Jun,up,A,II,published figure,#525252,LONG_DASH,2.0,hsc:E2f1,hsc:Jun,yes,regulator_to_target,0.021681061309390768,1.0,True,,edge_0054,2.0,2.0
+hsc:E2f4>Jun,b,HSCs,E2f4,Jun,up,A,II,published figure,#525252,LONG_DASH,2.0,hsc:E2f4,hsc:Jun,yes,regulator_to_target,0.026215020710544167,1.0,True,,edge_0055,2.0,2.0
+hsc:Elk1>Egr1,b,HSCs,Elk1,Egr1,up,A,III,published figure,#D66919,DASH_DOT,2.0,hsc:Elk1,hsc:Egr1,yes,regulator_to_target,0.011652332772417721,0.5431945680543194,True,,edge_0056,2.0,2.0
+hsc:Elk1>Fos,b,HSCs,Elk1,Fos,up,A,II,published figure,#525252,LONG_DASH,2.0,hsc:Elk1,hsc:Fos,yes,regulator_to_target,0.011652332772417721,0.5431945680543194,True,,edge_0057,2.0,2.0
+hsc:Elk1>Junb,b,HSCs,Elk1,Junb,up,A,II,published figure,#525252,LONG_DASH,2.0,hsc:Elk1,hsc:Junb,yes,regulator_to_target,0.011652332772417721,0.5431945680543194,True,,edge_0058,2.0,2.0
+hsc:Esr1>Fos,b,HSCs,Esr1,Fos,up,A,II,published figure,#525252,LONG_DASH,2.0,hsc:Esr1,hsc:Fos,yes,regulator_to_target,0.02965535525183243,1.0,True,,edge_0059,2.0,2.0
+hsc:Esr1>Jun,b,HSCs,Esr1,Jun,up,A,II,published figure,#525252,LONG_DASH,2.0,hsc:Esr1,hsc:Jun,yes,regulator_to_target,0.02965535525183243,1.0,True,,edge_0060,2.0,2.0
+hsc:Esr1>Junb,b,HSCs,Esr1,Junb,up,A,II,published figure,#525252,LONG_DASH,2.0,hsc:Esr1,hsc:Junb,yes,regulator_to_target,0.02965535525183243,1.0,True,,edge_0061,2.0,2.0
+hsc:Ets1>Cd9,b,HSCs,Ets1,Cd9,up,B,II,published figure,#525252,LONG_DASH,2.0,hsc:Ets1,hsc:Cd9,yes,regulator_to_target,0.039521021244392295,0.5431945680543194,True,,edge_0062,2.0,2.0
+hsc:Ets1>Dusp1,b,HSCs,Ets1,Dusp1,up,B,II,published figure,#525252,LONG_DASH,2.0,hsc:Ets1,hsc:Dusp1,yes,regulator_to_target,0.039521021244392295,0.5431945680543194,True,,edge_0063,2.0,2.0
+hsc:Ets1>Egr1,b,HSCs,Ets1,Egr1,up,A,III,published figure,#D66919,DASH_DOT,2.0,hsc:Ets1,hsc:Egr1,yes,regulator_to_target,0.039521021244392295,0.5431945680543194,True,,edge_0064,2.0,2.0
+hsc:Ets1>Fos,b,HSCs,Ets1,Fos,up,A,II,published figure,#525252,LONG_DASH,2.0,hsc:Ets1,hsc:Fos,yes,regulator_to_target,0.039521021244392295,0.5431945680543194,True,,edge_0065,2.0,2.0
+hsc:Ets1>Jun,b,HSCs,Ets1,Jun,up,B,II,published figure,#525252,LONG_DASH,2.0,hsc:Ets1,hsc:Jun,yes,regulator_to_target,0.039521021244392295,0.5431945680543194,True,,edge_0066,2.0,2.0
+hsc:Ets1>Pfn1,b,HSCs,Ets1,Pfn1,up,B,II,published figure,#525252,LONG_DASH,2.0,hsc:Ets1,hsc:Pfn1,yes,regulator_to_target,0.039521021244392295,0.5431945680543194,True,,edge_0067,2.0,2.0
+hsc:Myc>Cd63,b,HSCs,Myc,Cd63,up,A,II,published figure,#525252,LONG_DASH,2.0,hsc:Myc,hsc:Cd63,yes,regulator_to_target,0.03889745294236233,0.5431945680543194,True,,edge_0068,2.0,2.0
+hsc:Myc>Dusp1,b,HSCs,Myc,Dusp1,up,A,II,published figure,#525252,LONG_DASH,2.0,hsc:Myc,hsc:Dusp1,yes,regulator_to_target,0.03889745294236233,0.5431945680543194,True,,edge_0069,2.0,2.0
+hsc:Myc>Ier3,b,HSCs,Myc,Ier3,up,A,III,published figure,#D66919,DASH_DOT,2.0,hsc:Myc,hsc:Ier3,yes,regulator_to_target,0.03889745294236233,0.5431945680543194,True,,edge_0070,2.0,2.0
+hsc:Myc>Jun,b,HSCs,Myc,Jun,up,A,II,published figure,#525252,LONG_DASH,2.0,hsc:Myc,hsc:Jun,yes,regulator_to_target,0.03889745294236233,0.5431945680543194,True,,edge_0071,2.0,2.0
+hsc:Myc>Junb,b,HSCs,Myc,Junb,up,A,II,published figure,#525252,LONG_DASH,2.0,hsc:Myc,hsc:Junb,yes,regulator_to_target,0.03889745294236233,0.5431945680543194,True,,edge_0072,2.0,2.0
+hsc:Nfkb1>Cd74,b,HSCs,Nfkb1,Cd74,up,A,III,published figure,#D66919,DASH_DOT,2.0,hsc:Nfkb1,hsc:Cd74,yes,regulator_to_target,0.019924336625189103,1.0,True,,edge_0073,2.0,2.0
+hsc:Nfkb1>Ier3,b,HSCs,Nfkb1,Ier3,up,A,III,published figure,#D66919,DASH_DOT,2.0,hsc:Nfkb1,hsc:Ier3,yes,regulator_to_target,0.019924336625189103,1.0,True,,edge_0074,2.0,2.0
+hsc:Nfkb1>Junb,b,HSCs,Nfkb1,Junb,up,A,II,published figure,#525252,LONG_DASH,2.0,hsc:Nfkb1,hsc:Junb,yes,regulator_to_target,0.019924336625189103,1.0,True,,edge_0075,2.0,2.0
+hsc:Nfkb1>Nfkbia,b,HSCs,Nfkb1,Nfkbia,up,A,III,published figure,#D66919,DASH_DOT,2.0,hsc:Nfkb1,hsc:Nfkbia,yes,regulator_to_target,0.019924336625189103,1.0,True,,edge_0076,2.0,2.0
+hsc:Rela>Cd74,b,HSCs,Rela,Cd74,up,A,III,published figure,#D66919,DASH_DOT,2.0,hsc:Rela,hsc:Cd74,yes,regulator_to_target,0.028352731282577124,0.5806656219152094,True,,edge_0077,2.0,2.0
+hsc:Rela>Egr1,b,HSCs,Rela,Egr1,up,A,III,published figure,#D66919,DASH_DOT,2.0,hsc:Rela,hsc:Egr1,yes,regulator_to_target,0.028352731282577124,0.5806656219152094,True,,edge_0078,2.0,2.0
+hsc:Rela>Ier3,b,HSCs,Rela,Ier3,up,A,III,published figure,#D66919,DASH_DOT,2.0,hsc:Rela,hsc:Ier3,yes,regulator_to_target,0.028352731282577124,0.5806656219152094,True,,edge_0079,2.0,2.0
+hsc:Rela>Nfkbia,b,HSCs,Rela,Nfkbia,up,A,III,published figure,#D66919,DASH_DOT,2.0,hsc:Rela,hsc:Nfkbia,yes,regulator_to_target,0.028352731282577124,0.5806656219152094,True,,edge_0080,2.0,2.0
+hsc:Sp1>Apoe,b,HSCs,Sp1,Apoe,up,A,Outside,outside the groups,#6356BF,DOT,2.4,hsc:Sp1,hsc:Apoe,no,regulator_to_target,0.04456397110611632,0.6929130708692913,True,,edge_0081,2.4,2.6
+hsc:Sp1>Cd9,b,HSCs,Sp1,Cd9,up,A,II,published figure,#525252,LONG_DASH,2.0,hsc:Sp1,hsc:Cd9,no,regulator_to_target,0.04456397110611632,0.6929130708692913,True,,edge_0082,2.0,2.0
+hsc:Sp1>Egr1,b,HSCs,Sp1,Egr1,up,A,III,published figure,#D66919,DASH_DOT,2.0,hsc:Sp1,hsc:Egr1,no,regulator_to_target,0.04456397110611632,0.6929130708692913,True,,edge_0083,2.0,2.0
+hsc:Sp1>Fos,b,HSCs,Sp1,Fos,up,A,II,published figure,#525252,LONG_DASH,2.0,hsc:Sp1,hsc:Fos,no,regulator_to_target,0.04456397110611632,0.6929130708692913,True,,edge_0084,2.0,2.0
+hsc:Sp1>Ier3,b,HSCs,Sp1,Ier3,up,A,III,published figure,#D66919,DASH_DOT,2.0,hsc:Sp1,hsc:Ier3,no,regulator_to_target,0.04456397110611632,0.6929130708692913,True,,edge_0085,2.0,2.0
+hsc:Sp1>Jun,b,HSCs,Sp1,Jun,up,A,II,published figure,#525252,LONG_DASH,2.0,hsc:Sp1,hsc:Jun,no,regulator_to_target,0.04456397110611632,0.6929130708692913,True,,edge_0086,2.0,2.0
+hsc:Spi1>Fos,b,HSCs,Spi1,Fos,up,A,II,published figure,#525252,LONG_DASH,2.0,hsc:Spi1,hsc:Fos,yes,regulator_to_target,0.014579106120745084,1.0,True,,edge_0087,2.0,2.0
+hsc:Stat1>Apoe,b,HSCs,Stat1,Apoe,up,A,Outside,outside the groups,#6356BF,DOT,2.4,hsc:Stat1,hsc:Apoe,no,regulator_to_target,0.0340930448869387,0.5806656219152094,True,,edge_0088,2.4,2.6
+hsc:Stat1>Fos,b,HSCs,Stat1,Fos,up,A,II,published figure,#525252,LONG_DASH,2.0,hsc:Stat1,hsc:Fos,no,regulator_to_target,0.0340930448869387,0.5806656219152094,True,,edge_0089,2.0,2.0
+hsc:Stat1>H2-Aa,b,HSCs,Stat1,H2-Aa,up,A,III,added in this round,#D66919,DASH_DOT,2.0,hsc:Stat1,hsc:H2-Aa,no,regulator_to_target,0.0340930448869387,0.5806656219152094,True,,edge_0090,2.0,2.0
+hsc:Stat1>H2-Eb1,b,HSCs,Stat1,H2-Eb1,up,A,III,added in this round,#D66919,DASH_DOT,2.0,hsc:Stat1,hsc:H2-Eb1,no,regulator_to_target,0.0340930448869387,0.5806656219152094,True,,edge_0091,2.0,2.0
+hsc:Stat1>Jun,b,HSCs,Stat1,Jun,up,A,II,published figure,#525252,LONG_DASH,2.0,hsc:Stat1,hsc:Jun,no,regulator_to_target,0.0340930448869387,0.5806656219152094,True,,edge_0092,2.0,2.0
+hsc:Stat1>Junb,b,HSCs,Stat1,Junb,up,A,II,published figure,#525252,LONG_DASH,2.0,hsc:Stat1,hsc:Junb,no,regulator_to_target,0.0340930448869387,0.5806656219152094,True,,edge_0093,2.0,2.0
+hsc:Tp53>Dusp1,b,HSCs,Trp53,Dusp1,up,A,II,published figure,#525252,LONG_DASH,2.0,hsc:Tp53,hsc:Dusp1,yes,regulator_to_target,0.037458044686682734,1.0,True,,edge_0094,2.0,2.0
+hsc:Tp53>Egr1,b,HSCs,Trp53,Egr1,up,A,III,published figure,#D66919,DASH_DOT,2.0,hsc:Tp53,hsc:Egr1,yes,regulator_to_target,0.037458044686682734,1.0,True,,edge_0095,2.0,2.0
+hsc:Tp53>Fos,b,HSCs,Trp53,Fos,up,A,II,published figure,#525252,LONG_DASH,2.0,hsc:Tp53,hsc:Fos,yes,regulator_to_target,0.037458044686682734,1.0,True,,edge_0096,2.0,2.0
+hsc:Ar>Lars2,b,HSCs,Ar,Lars2,down,B,III,published figure,#D66919,DASH_DOT,2.0,hsc:Ar,hsc:Lars2,no,regulator_to_target,0.01601481967828886,1.0,True,,edge_0097,2.0,2.0
+hsc:Ar>Rela,b,HSCs,Ar,Rela,down,A,III,published figure,#D66919,DASH_DOT,2.0,hsc:Ar,hsc:Rela,no,regulator_to_target,0.01601481967828886,1.0,True,,edge_0098,2.0,2.0
+hsc:Cebpa>Lars2,b,HSCs,Cebpa,Lars2,down,B,III,published figure,#D66919,DASH_DOT,2.0,hsc:Cebpa,hsc:Lars2,yes,regulator_to_target,0.03788243977174447,1.0,True,,edge_0099,2.0,2.0
+hsc:Cebpa>Mpo,b,HSCs,Cebpa,Mpo,down,B,III,published figure,#D66919,DASH_DOT,2.0,hsc:Cebpa,hsc:Mpo,yes,regulator_to_target,0.03788243977174447,1.0,True,,edge_0100,2.0,2.0
+hsc:Cebpa>Trf,b,HSCs,Cebpa,Trf,down,A,Outside,outside the groups,#6356BF,DOT,2.4,hsc:Cebpa,hsc:Trf,no,regulator_to_target,0.03788243977174447,1.0,True,,edge_0101,2.4,2.6
+hsc:E2f1>Mcm2,b,HSCs,E2f1,Mcm2,down,B,I,published figure,#279EA4,SOLID,2.0,hsc:E2f1,hsc:Mcm2,yes,regulator_to_target,0.04993301812138505,0.3317366826331737,True,,edge_0102,2.0,2.0
+hsc:E2f1>Mcm5,b,HSCs,E2f1,Mcm5,down,A,I,published figure,#279EA4,SOLID,2.0,hsc:E2f1,hsc:Mcm5,yes,regulator_to_target,0.04993301812138505,0.3317366826331737,True,,edge_0103,2.0,2.0
+hsc:E2f1>Mcm6,b,HSCs,E2f1,Mcm6,down,A,I,published figure,#279EA4,SOLID,2.0,hsc:E2f1,hsc:Mcm6,yes,regulator_to_target,0.04993301812138505,0.3317366826331737,True,,edge_0104,2.0,2.0
+hsc:E2f1>Rela,b,HSCs,E2f1,Rela,down,A,III,published figure,#D66919,DASH_DOT,2.0,hsc:E2f1,hsc:Rela,yes,regulator_to_target,0.04993301812138505,0.3317366826331737,True,,edge_0105,2.0,2.0
+hsc:E2f1>Rrm1,b,HSCs,E2f1,Rrm1,down,A,I,published figure,#279EA4,SOLID,2.0,hsc:E2f1,hsc:Rrm1,yes,regulator_to_target,0.04993301812138505,0.3317366826331737,True,,edge_0106,2.0,2.0
+hsc:E2f1>Serp1,b,HSCs,E2f1,Serp1,down,B,I,published figure,#279EA4,SOLID,2.0,hsc:E2f1,hsc:Serp1,yes,regulator_to_target,0.04993301812138505,0.3317366826331737,True,,edge_0107,2.0,2.0
+hsc:E2f2>Mcm5,b,HSCs,E2f2,Mcm5,down,A,I,published figure,#279EA4,SOLID,2.0,hsc:E2f2,hsc:Mcm5,yes,regulator_to_target,0.010934426166966287,0.05927940720592794,True,,edge_0108,2.0,2.0
+hsc:E2f2>Mcm6,b,HSCs,E2f2,Mcm6,down,A,I,published figure,#279EA4,SOLID,2.0,hsc:E2f2,hsc:Mcm6,yes,regulator_to_target,0.010934426166966287,0.05927940720592794,True,,edge_0109,2.0,2.0
+hsc:E2f3>Mcm5,b,HSCs,E2f3,Mcm5,down,A,I,published figure,#279EA4,SOLID,2.0,hsc:E2f3,hsc:Mcm5,no,regulator_to_target,0.010255366064737263,0.02051979480205198,True,*,edge_0110,2.0,2.0
+hsc:E2f3>Mcm6,b,HSCs,E2f3,Mcm6,down,A,I,published figure,#279EA4,SOLID,2.0,hsc:E2f3,hsc:Mcm6,no,regulator_to_target,0.010255366064737263,0.02051979480205198,True,*,edge_0111,2.0,2.0
+hsc:E2f4>Mcm3,b,HSCs,E2f4,Mcm3,down,A,I,published figure,#279EA4,SOLID,2.0,hsc:E2f4,hsc:Mcm3,yes,regulator_to_target,0.043937779103682115,1.0,True,,edge_0112,2.0,2.0
+hsc:E2f4>Mcm5,b,HSCs,E2f4,Mcm5,down,A,I,published figure,#279EA4,SOLID,2.0,hsc:E2f4,hsc:Mcm5,yes,regulator_to_target,0.043937779103682115,1.0,True,,edge_0113,2.0,2.0
+hsc:E2f4>Mcm6,b,HSCs,E2f4,Mcm6,down,A,I,published figure,#279EA4,SOLID,2.0,hsc:E2f4,hsc:Mcm6,yes,regulator_to_target,0.043937779103682115,1.0,True,,edge_0114,2.0,2.0
+hsc:E2f4>Mki67,b,HSCs,E2f4,Mki67,down,A,I,published figure,#279EA4,SOLID,2.0,hsc:E2f4,hsc:Mki67,yes,regulator_to_target,0.043937779103682115,1.0,True,,edge_0115,2.0,2.0
+hsc:E2f4>Rrm1,b,HSCs,E2f4,Rrm1,down,A,I,published figure,#279EA4,SOLID,2.0,hsc:E2f4,hsc:Rrm1,yes,regulator_to_target,0.043937779103682115,1.0,True,,edge_0116,2.0,2.0
+hsc:Egr1>Hbp1,b,HSCs,Egr1,Hbp1,down,B,Outside,outside the groups,#6356BF,DOT,2.4,hsc:Egr1,hsc:Hbp1,no,regulator_to_target,0.03774009137983592,1.0,True,,edge_0117,2.4,2.6
+hsc:Egr1>Rela,b,HSCs,Egr1,Rela,down,A,III,published figure,#D66919,DASH_DOT,2.0,hsc:Egr1,hsc:Rela,yes,regulator_to_target,0.03774009137983592,1.0,True,,edge_0118,2.0,2.0
+hsc:Egr1>Sun2,b,HSCs,Egr1,Sun2,down,B,III,published figure,#D66919,DASH_DOT,2.0,hsc:Egr1,hsc:Sun2,yes,regulator_to_target,0.03774009137983592,1.0,True,,edge_0119,2.0,2.0
+hsc:Foxo3>Hbp1,b,HSCs,Foxo3,Hbp1,down,A,Outside,outside the groups,#6356BF,DOT,2.4,hsc:Foxo3,hsc:Hbp1,no,regulator_to_target,0.015537139952750757,0.3317366826331737,True,,edge_0120,2.4,2.6
+hsc:Foxo3>Txnip,b,HSCs,Foxo3,Txnip,down,A,III,published figure,#D66919,DASH_DOT,2.0,hsc:Foxo3,hsc:Txnip,yes,regulator_to_target,0.015537139952750757,0.3317366826331737,True,,edge_0121,2.0,2.0
+hsc:Hif1a>Trf,b,HSCs,Hif1a,Trf,down,A,Outside,outside the groups,#6356BF,DOT,2.4,hsc:Hif1a,hsc:Trf,no,regulator_to_target,0.010224367569083318,1.0,True,,edge_0122,2.4,2.6
+hsc:Mitf>Kit,b,HSCs,Mitf,Kit,down,A,Outside,outside the groups,#6356BF,DOT,2.4,hsc:Mitf,hsc:Kit,no,regulator_to_target,0.022356357689347923,0.3317366826331737,True,,edge_0123,2.4,2.6
+hsc:Mitf>Ogdh,b,HSCs,Mitf,Ogdh,down,B,Outside,outside the groups,#6356BF,DOT,2.4,hsc:Mitf,hsc:Ogdh,no,regulator_to_target,0.022356357689347923,0.3317366826331737,True,,edge_0124,2.4,2.6
+hsc:Myc>Hbp1,b,HSCs,Myc,Hbp1,down,A,Outside,outside the groups,#6356BF,DOT,2.4,hsc:Myc,hsc:Hbp1,no,regulator_to_target,0.02628948211775387,1.0,True,,edge_0125,2.4,2.6
+hsc:Myc>Mpo,b,HSCs,Myc,Mpo,down,A,III,published figure,#D66919,DASH_DOT,2.0,hsc:Myc,hsc:Mpo,yes,regulator_to_target,0.02628948211775387,1.0,True,,edge_0126,2.0,2.0
+hsc:Mycn>Mcm2,b,HSCs,Mycn,Mcm2,down,A,I,published figure,#279EA4,SOLID,2.0,hsc:Mycn,hsc:Mcm2,yes,regulator_to_target,0.017451364260151526,0.01025989740102599,True,*,edge_0127,2.0,2.0
+hsc:Mycn>Mcm3,b,HSCs,Mycn,Mcm3,down,A,I,published figure,#279EA4,SOLID,2.0,hsc:Mycn,hsc:Mcm3,yes,regulator_to_target,0.017451364260151526,0.01025989740102599,True,*,edge_0128,2.0,2.0
+hsc:Mycn>Mcm5,b,HSCs,Mycn,Mcm5,down,A,I,published figure,#279EA4,SOLID,2.0,hsc:Mycn,hsc:Mcm5,yes,regulator_to_target,0.017451364260151526,0.01025989740102599,True,*,edge_0129,2.0,2.0
+hsc:Mycn>Mcm6,b,HSCs,Mycn,Mcm6,down,A,I,published figure,#279EA4,SOLID,2.0,hsc:Mycn,hsc:Mcm6,yes,regulator_to_target,0.017451364260151526,0.01025989740102599,True,*,edge_0130,2.0,2.0
+hsc:Sp1>Kit,b,HSCs,Sp1,Kit,down,A,Outside,outside the groups,#6356BF,DOT,2.4,hsc:Sp1,hsc:Kit,no,regulator_to_target,0.03807173039271347,1.0,True,,edge_0131,2.4,2.6
+hsc:Sp1>Mpo,b,HSCs,Sp1,Mpo,down,A,III,published figure,#D66919,DASH_DOT,2.0,hsc:Sp1,hsc:Mpo,no,regulator_to_target,0.03807173039271347,1.0,True,,edge_0132,2.0,2.0
+hsc:Sp1>Rela,b,HSCs,Sp1,Rela,down,A,III,published figure,#D66919,DASH_DOT,2.0,hsc:Sp1,hsc:Rela,no,regulator_to_target,0.03807173039271347,1.0,True,,edge_0133,2.0,2.0
+hsc:Tp53>Mki67,b,HSCs,Trp53,Mki67,down,A,I,published figure,#279EA4,SOLID,2.0,hsc:Tp53,hsc:Mki67,yes,regulator_to_target,0.04151694087471027,1.0,True,,edge_0134,2.0,2.0
+hsc:Tp53>Rela,b,HSCs,Trp53,Rela,down,A,III,published figure,#D66919,DASH_DOT,2.0,hsc:Tp53,hsc:Rela,yes,regulator_to_target,0.04151694087471027,1.0,True,,edge_0135,2.0,2.0
+hsc:Tp53>Rrm1,b,HSCs,Trp53,Rrm1,down,A,I,published figure,#279EA4,SOLID,2.0,hsc:Tp53,hsc:Rrm1,yes,regulator_to_target,0.04151694087471027,1.0,True,,edge_0136,2.0,2.0

@@ -1,0 +1,17 @@
+/GeroEngine-primary/inputs/
+/GeroEngine-primary/models/
+*.zip
+.venv/
+__pycache__/
+*.pyc
+replay_results/
+/GeroEngine-analysis/
+/analysis/inputs/
+/analysis/models/
+*.pth
+*.pkl
+*.npz
+*.npy
+*.h5ad
+geroengine_results/
+backup/

@@ -1,0 +1,10 @@
+{
+  "scope": "Frozen primary-male cross-sex GeroVector diagnostic. Original loader, model, environment and inference helpers are reused unchanged. This file does not alter any historical female source/result lock.",
+  "files": {
+    "research_geroengine_data.py": "7b88605ea8e243cb45635b4a86ffd38844a5d99ebb14e786b0be1fe089bc6309",
+    "research_geroengine_models.py": "9b19285d71131294a21db486bf3e1b3e1b8219b0ef2e44c8aacd0d169649a0c2",
+    "research_geroengine_env.py": "b0fa0e3fd436d41e22f741fd15827e94ed4964c73940aa6031de7adfbdc12b92",
+    "inference/research_geroengine_inference_base.py": "d77e6d6d1d89a7684c11e28d1191fb77c182c99ffc5ff4211ff6f4869ee5f292",
+    "inference/research_geroengine_inference_run.py": "81f2872197f5639af581e40e0d1aa7aeb8e606a34cbde100bbec2e6cbc082716"
+  }
+}

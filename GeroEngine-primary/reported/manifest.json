@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "files": {
+    "GeroEngine_S_Table_5.csv": {
+      "rows": 1366,
+      "sha256": "a75c01f4be93c3575298898287992ba45331c85122c0245968398a20821918b9"
+    },
+    "GeroEngine_pathway_enrichment.csv": {
+      "rows": 471,
+      "sha256": "0c4a0a48b938ed014125733041d67acf90555c16083d3fecf54f250404530de3"
+    },
+    "GeroEngine_regulator_control_production.csv": {
+      "rows": 1376,
+      "sha256": "eeffa85ce956802795570794671ec89970928c3b9f175779a8ee0b0bea70efd9"
+    },
+    "S-Dat.csv": {
+      "rows": 134,
+      "sha256": "4955bd5a60b36be854152f51bcf35da4f482fec544cf65d0c20b671298aedf30"
+    },
+    "paired_contrast_rows.csv": {
+      "rows": 3060,
+      "sha256": "7493fa819da3f6db57ca4936c39cd618b5a38dc70d15501da481ac6b06a432a2"
+    }
+  }
+}

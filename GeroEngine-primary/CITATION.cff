@@ -1,0 +1,14 @@
+cff-version: "1.2.0"
+message: "Please cite the GeroEngine article and specify the version of the software you used."
+type: software
+title: "GeroEngine"
+authors:
+  - family-names: "Bhak"
+    given-names: "Youngmin"
+license: MIT
+keywords:
+  - "single-cell transcriptomics"
+  - "aging"
+  - "microglia"
+  - "hematopoietic stem cells"
+

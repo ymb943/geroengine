@@ -1,0 +1,1623 @@
+{
+  "version": 1,
+  "source_label": "2026_12_18_01_25_33",
+  "source_sha256": {
+    "identifiable_data/summary.json": "dccf71d37230ae74604b6543a29a7948e2de3e22f23b936f80ae9438866da892",
+    "identifiable_data/verified_panels.csv": "406a29127cdf2ffd863e936c8477774457da6161b7cc7e5663b25aa30d7e02af",
+    "identifiable_data/configuration.json": "10e4a5b93f07f17b4bd1014e0af961ee34406a9cf124609d1f9ca08cbc1712eb",
+    "F7/GeroNetwork_final.png": "51ca93f6fb62923ed11d865e1f9bba5fe52491ea3c88d21d5d0a01782f5530f6",
+    "F7/GeroNetwork_final.svg": "463943055e0acb80417cd9e2ba1d397d009c4413cda51432785c5d13ffb8250e",
+    "F7/GeroNetwork_final.pdf": "bcc0725f86895982a211717459303fd0694ce267d75cd55263f988d112c32444",
+    "F2-F5/Trajectory_Alignment_Main.png": "f8d5c5eeb26ec70ff48d3793d4c0266dc24eab024c2d8773616f358260a22efc",
+    "F2-F5/Trajectory_Alignment_Main.svg": "35bb2060dcf6a3585642c10d144a1767a402a85177ca25b807a7f3315ce88021",
+    "F2-F5/Variance_Denoising_Main.png": "7261cdd2a8257fadad0511b40c54c6248317857e75b0c9ec5778abf429708639",
+    "F2-F5/Variance_Denoising_Main.svg": "d309e2e4b6887662ac80cef148e3eb0bf1cac460e51c3f571bb18d356bd98abb",
+    "F2-F5/LFC_Variance_Main.png": "eabcfadc416e6bc819c0565603c833ede56cccc2dba2946a9aeff4c706c9d496",
+    "F2-F5/LFC_Variance_Main.svg": "202834cc7f0082f4479005a6ca0435830fc4a419aa5e2974b218f6612b339819",
+    "F2-F5/Gene_Gene_Cor_Main.png": "dda8d7ad1b5281a0605dfb6774a51d4ad6472f5535f73d7464b35d9c1cb58d94",
+    "F2-F5/Gene_Gene_Cor_Main.svg": "b366f2433d4e46d47dc3443df60108c3de4ed4f09fd37d54c01a2c09c3b4e61b",
+    "F2-F5/MMD_Main.png": "817e9f7c0d5edef809ea6e8e5d35cd64963f1e77ceea47d59bc2a191ed3f159e",
+    "F2-F5/MMD_Main.svg": "d7507b4a9c79ffb9ef4ff9ce2480ab97dca6fb8b114d1fd0202f23167f218c18",
+    "F2-F5/Trajectory_Alignment_OOD_Male.png": "babce61258531970721c9a5514bf9d529b5ee5e9fd06242f84859c56893df466",
+    "F2-F5/Trajectory_Alignment_OOD_Male.svg": "a6de7b4a67f7b230ec816bef29524a9754d6f203ea0faa042dfcf3c4d88f98d1",
+    "F2-F5/Variance_Denoising_OOD_Male.png": "fb9c0eab2050fe50e6cc26c5c1119ccc98e889def45a56e379b6d7f9d2df2ae2",
+    "F2-F5/Variance_Denoising_OOD_Male.svg": "3f1da66ed3f5bb30107ced3a099a4be1e758f6a1633b6523a8378832b9d5a788",
+    "F2-F5/LFC_Variance_OOD_Male.png": "678c48c2b8756fe36ad9e444ed4577fbd81c4e5f105cf3feb072a90c0df0a603",
+    "F2-F5/LFC_Variance_OOD_Male.svg": "ce06ed7d7f50ec07e9814a7386fb09b62af7893efbe551cfb116f6621f7f44a3",
+    "F2-F5/Gene_Gene_Cor_Age_Gen.png": "c7465d02c704dc90a3ddda5aa891ab1e8759b17e4d9926eeb7fe126897467cb7",
+    "F2-F5/Gene_Gene_Cor_Age_Gen.svg": "aa4889b68f44f47218b0bdb96dc2a455f73f024733b51e5f456b5b97a16e0b51",
+    "F2-F5/MMD_Age_Gen.png": "d264ef7d433b4577f78750814f6c753b8ddd3f43b587a2e421afbb5d4753d809",
+    "F2-F5/MMD_Age_Gen.svg": "cc5746c2832e69489ffbff760199b255bd2b08b728aa52ccbea11748f5afba76",
+    "F2-F5/Trajectory_Alignment_CrossSex.png": "725bfe2831b8b6958174a15f8d3092351f1e087335db2aa2fd6124f31396d866",
+    "F2-F5/Trajectory_Alignment_CrossSex.svg": "243e65aae0e99f495c56905b3cd3772f31a35449fe46379fc8321a433c2f3e50",
+    "F2-F5/Variance_Denoising_CrossSex.png": "898582d0dcfadcadb488032a7db66813e779d81940efc7e036fc810b798dee30",
+    "F2-F5/Variance_Denoising_CrossSex.svg": "46732229fd52ce1eb1837679358878f5777a42563ed4a83131e927925dc712df",
+    "F2-F5/LFC_Variance_CrossSex.png": "8fefb077ca3666bed3f08dda6b5facc189b53402c2b3b135f0208047c13994b6",
+    "F2-F5/LFC_Variance_CrossSex.svg": "3e32ba1073c8aa23ea7991a019076370584f31fdc18a68b8351fe51557a97638",
+    "F2-F5/Gene_Gene_Cor_CrossSex_Gen.png": "1247a2e7ae2adfcc0a72eb437629a26989797410d86e1a1511cf0a7f0abc8320",
+    "F2-F5/Gene_Gene_Cor_CrossSex_Gen.svg": "f1422a0704978dd6e7b4f5193ea49520a89146ccb0c9d3c3462cad9e04950ab0",
+    "F2-F5/MMD_CrossSex_Gen.png": "67db34e2658b09be9091d334bdafc1e4c0db74c1f8e952eafb6fe04b1736cb30",
+    "F2-F5/MMD_CrossSex_Gen.svg": "602c5e5433deb3b2a4acda1f3196778ee7a5da5db905293fda051f5072c7062f",
+    "F2-F5/Trajectory_Alignment_Rejuvenation.png": "8e9a2feaa048a95eb4d3544c8f04c597decc4937692a15e6a11a6a1dccbb47e6",
+    "F2-F5/Trajectory_Alignment_Rejuvenation.svg": "97e91a42f8ee4f840ec01a0a80c7808e21932084dfb630b4a0f9343fdf972e72",
+    "F2-F5/Variance_Denoising_Rejuvenation.png": "9ac0e6fd29dc29de45628a054417d8f1e6624dca348324bb72416192d5f89dd7",
+    "F2-F5/Variance_Denoising_Rejuvenation.svg": "04114a84ce829b02dc272ba1d644b34ea04ab738ce87544abab69e5a7779e8ce",
+    "F2-F5/LFC_Variance_Rejuvenation.png": "716d2f6af6b836f868da16723083f08ea7c44e825d3b11102f1ba83c95ddc800",
+    "F2-F5/LFC_Variance_Rejuvenation.svg": "f6f7c81178809452bb5e574de2bee1bb2831d9475b254fe0bcc642a607038b5f",
+    "F2-F5/Gene_Gene_Cor_Rejuvenation.png": "22c00a7bf7b680d4483fa127c82d40093ca3b78a778babf78e8b61b07d22f750",
+    "F2-F5/Gene_Gene_Cor_Rejuvenation.svg": "48a64c9d62e954b950565559fc3bcfcfc29f350b85b296aa4bcddd4f72c97a45",
+    "F2-F5/MMD_Rejuvenation.png": "258aa17693662289f889b7f01d87828a93d9ae61f89c131c2b9d1056c1a532f2",
+    "F2-F5/MMD_Rejuvenation.svg": "b240823314638ca21d32217153f6448000177155a5d20f682bfffae56b1214f0",
+    "F8/Forward_Reverse_Target_Overlap_Clamped.png": "b4a91bf459f517e210688626f27455e7ab758b7e624b6e659c96ffc57c430620",
+    "F8/Forward_Reverse_Target_Overlap_Clamped.svg": "9849ef6446b188563e14376d8018c236db54d554013f7fa534bfa8f6310841db",
+    "F8/Forward_Reverse_Target_Overlap_NoClamp.png": "8f7ed11cec130434e6520c29fd74d40d75350d31c236239e3bef580a22931536",
+    "F8/Forward_Reverse_Target_Overlap_NoClamp.svg": "dd46d638963a8bbabcaf84aba933b1608b5442f1523a14f1e4d31bf29cb294bc",
+    "S8/Trajectory_Alignment_CrossSex.png": "e02df90a4dfed69eac11b4f7113e1f237f5a119fc0f74f4309f9039bbf74e7ce",
+    "S8/Trajectory_Alignment_CrossSex.svg": "ef2d223bbe65d823d27a5350ac3df150627109474f791dc8fc585c6cdcb506d6",
+    "S8/Variance_Denoising_CrossSex.png": "45d4fcbad067230334d73ddb105eda305ac96811f8f9331bf35c373a6111a78b",
+    "S8/Variance_Denoising_CrossSex.svg": "45a070b8d3894aee28d01e38084d0ee1e60b2e2571b7ed434264f4d94508a57b",
+    "S8/LFC_Variance_CrossSex.png": "e6c25c9305ff203deb5dc87469b148fb9cdbee79b66360a93f3a7bcba4d29188",
+    "S8/LFC_Variance_CrossSex.svg": "7606bccafc89b6f090ca36d03964df3be1a3812fff6add4a99adc1335b0c6b04",
+    "S8/Gene_Gene_Cor_CrossSex_Gen.png": "f371f1f6f587d6b598ab166a236fd52e3a41573145234437f1472b2614ece869",
+    "S8/Gene_Gene_Cor_CrossSex_Gen.svg": "2fad816bc677592480c0972b76d3e3f4583e65f65b28a9d2313b5dc49df16351",
+    "S8/MMD_CrossSex_Gen.png": "d3e011243c9a52f3415dc798e659401f013d00c174a81d9ddd5627d8c15563d3",
+    "S8/MMD_CrossSex_Gen.svg": "28c219d70ab16ad5be0a2bf6a230396d48a642746df32813f2f1acc679d70940",
+    "S9/Trajectory_Alignment_CrossSex.png": "24ca0b75d5ad77f134c337699a711aa208356a27d344ebd8a1d3598a038d4af3",
+    "S9/Trajectory_Alignment_CrossSex.svg": "399388da665345e2ee2571ad4b9324c52be335544e3b18e7c3c2a6c83954c7ec",
+    "S9/Variance_Denoising_CrossSex.png": "9fb826dada3859b09cad0841d7fed881bb9e665cb4a435d11aab8ffe2f3f7af3",
+    "S9/Variance_Denoising_CrossSex.svg": "4360798b3170adc09a50dda0580c4d80f3b098e7ea1a1d38bcea98807e3edf0b",
+    "S9/LFC_Variance_CrossSex.png": "312037da97805a6809d71d9acb3170e7967cbba2251a20f4704b3fa4e2371449",
+    "S9/LFC_Variance_CrossSex.svg": "45dfe981e724df80743e69d5ae22cbd22ea04e550394bc70c96241b3f3932447",
+    "S9/Gene_Gene_Cor_CrossSex_Gen.png": "8a26c0c537d19e93b4ad34866e9058062baef365709e3ef32cb8da1ec8165483",
+    "S9/Gene_Gene_Cor_CrossSex_Gen.svg": "4e652d30d5398782422baf4cf57953781327f54295089bfb0977f646b50e8b0b",
+    "S9/MMD_CrossSex_Gen.png": "2ad35b63c00e375b9d3c9a542ceae76bd0d80dc03c91f2126d9d7efe562fdc35",
+    "S9/MMD_CrossSex_Gen.svg": "ce5b3d5caf95c488e15d50ba649480c02fe53217056d4cf5f9eb028babb437ff",
+    "S10/Trajectory_Alignment_CrossSex.png": "c139255e4a69121c40bba88ad54877de4049749618de37e4b9205e3f844ea952",
+    "S10/Trajectory_Alignment_CrossSex.svg": "831f231694cc3a4912bd8148fb6cf7d703f8521fe541ced384842784ccbf783e",
+    "S10/Variance_Denoising_CrossSex.png": "7797fd93ec7bfacaa6d591163a920b7f8f8ca97f16ff23039c8c605252126883",
+    "S10/Variance_Denoising_CrossSex.svg": "58b108b02dcdf2743d29762f26a02d98c027eb5d9fecd7227ca9023a4c16f593",
+    "S10/LFC_Variance_CrossSex.png": "c390489ed6ca98187bb497e99edcd7371a2eea1477869a9767f71306f676ea3b",
+    "S10/LFC_Variance_CrossSex.svg": "e57b591171cff583b9973f0261b03cfc739e4a660e95fceb7fb5bdc84b703b59",
+    "S10/Gene_Gene_Cor_CrossSex_Gen.png": "14e72521ab84ba2f4a93f26d2f24317bf04a2a901189b75c6f577d778e747a89",
+    "S10/Gene_Gene_Cor_CrossSex_Gen.svg": "c870e8399de8415c731d43e90910d2beee55fdb5315239c731f711a2d6b08acd",
+    "S10/MMD_CrossSex_Gen.png": "e6b2a3e0d70fcdc5c64bd90f61ebb896090869e51aaa7feaf25fc20164d27345",
+    "S10/MMD_CrossSex_Gen.svg": "1acbe3875c6e6e479ffd78135d32ad3ffe5e092f7ca89226a2fca991c97cd088",
+    "S6/Elbow_Microglia_Up.png": "bfce11689a0da881da0c58e28a95d4cbe5e2a7c0a5c0ee1a92387441072c9f0f",
+    "S6/Elbow_Microglia_Up.svg": "d67dc7e33547943a8908369b5157cad2e59cee61ff4b7e6bc6516b33162e5da5",
+    "S6/Elbow_Microglia_Down.png": "eeb27d58c3f4d9c81981c2efc085775b5b38d5c9d8b531e65ebd425e5886a032",
+    "S6/Elbow_Microglia_Down.svg": "3d4e3baa004b30e3ab5e8e8ddff2b07bc03e692c92cd7ceb864688852ad97ae4",
+    "S6/Elbow_HSC_Up.png": "c2d940f57c32f33f849d4f02f005a72c03ece62094f0a23ac5ff2a2969846641",
+    "S6/Elbow_HSC_Up.svg": "e6622e4af622cc1870d2e435be38844c27a1eb0361149eb42ab4787c3e6d96ba",
+    "S6/Elbow_HSC_Down.png": "d1ecc1c72bfb3b1feeff8a7a66dd0a82514e34236b2d80305a5234b54fbf32ed",
+    "S6/Elbow_HSC_Down.svg": "4011a640d4037378abecd6f429be0478bed3ffbd17550673f1f44fbd9b4e66d4",
+    "S11/figures/01_Donor_variance_original.png": "b28809fc2aa9088a413065001df150dab2027131daf2e3a56dbe8518a5c580c7",
+    "S11/figures/01_Donor_variance_original.svg": "540c926799d49cb360ade26ff739b64e23fd7bea8579423cd203d6e3c18983ad",
+    "S11/figures/01_Donor_variance_original.pdf": "3753dd1b7f56d1466b83a4d032aba284e885faed3d44d6cd26c471eef023cdf8",
+    "S11/figures/02_Donor_variance_equalized.png": "a1bca75753bcc58cd4517cd88f40e7a40ba388e8c678749c076ce46b42762aa3",
+    "S11/figures/02_Donor_variance_equalized.svg": "fb7795213a1b14fa35a5ee9c5f1d6d2388c5fd5f96883544f2578816ac74763d",
+    "S11/figures/02_Donor_variance_equalized.pdf": "9ad855717d91bb56f099a396f263965de3f3c69ccec8865715dd9b71b1045b6b",
+    "S1A/HVG_Variance_Distribution.png": "d2d52e2968d36d0a6bc61de82e18b03dd87839e645fdc52c22e5854a69cf29ee",
+    "S1A/HVG_Variance_Distribution.svg": "092e70713d110579f4ac36361a45058654b7e9a18204eba4410340cda3d85e9b",
+    "S1B/HVG_Variance_Distribution.png": "5315775549063fe29911112db7f546e59bf2573d86b8b97785a512f28dd86ab5",
+    "S1B/HVG_Variance_Distribution.svg": "8ba9eb893daea8aa924754064eaaebac1a4a6d3892c912b23ed5f9eeae38da19",
+    "S8/State_Accuracy_CrossSex.svg": "8f59ab16b3f70c38e5e3986c51572967f7f67f90b7899331ae930eccff9dd984",
+    "S9/State_Accuracy_CrossSex.svg": "24bb6201641f584c9f15eeb9160e5f9e779c61952cc515bfc1f0e7d5fe8df4c7",
+    "S10/State_Accuracy_CrossSex.svg": "23022a524ef58138291384306ad42a4d6a6734f1335de909e7ed4660728b3113",
+    "S11/figures/03_Depth_sensitivity_Microglia.png": "70b125f9f50c6810dea14bdd9d59af32a03031cc8abc390865b43390e5856664",
+    "S11/figures/04_Depth_sensitivity_HSC.png": "0b673bc6c22665e6a04397a34e0e5e54c2e57b657853585f2657c34da697f9b7"
+  },
+  "fixed": {
+    "F2/pca_hsc.png": {
+      "crop": [
+        0.5067750678,
+        0.7729695829,
+        1.0,
+        1.0
+      ],
+      "crop_px": [
+        3740,
+        4930,
+        7380,
+        6378
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "92354dc8cdb80cc498a3e1cb810a29a7a3eccea73df5d8fc8a8712de7c299642",
+      "size_px": [
+        3640,
+        1448
+      ],
+      "source": "approved/figures/fig_main_performance_main_2026_10_04_15_39_01.pdf",
+      "source_sha256": "363f9812973e8026ba786a7eccee4e4d63b45338204edb349b6c04d739c44331",
+      "source_size_px": [
+        7380,
+        6378
+      ]
+    },
+    "F2/pca_mic.png": {
+      "crop": [
+        0.5067750678,
+        0.533082471,
+        1.0,
+        0.7729695829
+      ],
+      "crop_px": [
+        3740,
+        3400,
+        7380,
+        4930
+      ],
+      "panel_letter_clip": [
+        0.5094850949,
+        0.5385700847,
+        0.5235772358,
+        0.5650674193
+      ],
+      "panel_letter_clip_px": [
+        3760,
+        3435,
+        3864,
+        3604
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "79f2086b18b0edb20ecd5ea6af5468278659a92b7a22a1416fecfeac813fb397",
+      "size_px": [
+        3640,
+        1530
+      ],
+      "source": "approved/figures/fig_main_performance_main_2026_10_04_15_39_01.pdf",
+      "source_sha256": "363f9812973e8026ba786a7eccee4e4d63b45338204edb349b6c04d739c44331",
+      "source_size_px": [
+        7380,
+        6378
+      ]
+    },
+    "F2/scatter_hsc.png": {
+      "crop": [
+        0.0,
+        0.7729695829,
+        0.5067750678,
+        1.0
+      ],
+      "crop_px": [
+        0,
+        4930,
+        3740,
+        6378
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "cd4e6a50b451d57423f1dc82aaa72537a6a70331f0ad3398fcdf05851cdec088",
+      "size_px": [
+        3740,
+        1448
+      ],
+      "source": "approved/figures/fig_main_performance_main_2026_10_04_15_39_01.pdf",
+      "source_sha256": "363f9812973e8026ba786a7eccee4e4d63b45338204edb349b6c04d739c44331",
+      "source_size_px": [
+        7380,
+        6378
+      ]
+    },
+    "F2/scatter_mic.png": {
+      "crop": [
+        0.0,
+        0.533082471,
+        0.5067750678,
+        0.7729695829
+      ],
+      "crop_px": [
+        0,
+        3400,
+        3740,
+        4930
+      ],
+      "panel_letter_clip": [
+        0.0257452575,
+        0.5393540295,
+        0.0459349593,
+        0.5650674193
+      ],
+      "panel_letter_clip_px": [
+        190,
+        3440,
+        339,
+        3604
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "f6ed88c1d275725e3c1cd84bdc1e9d58fff027d1c2d737b6067a9fee2e4d47c5",
+      "size_px": [
+        3740,
+        1530
+      ],
+      "source": "approved/figures/fig_main_performance_main_2026_10_04_15_39_01.pdf",
+      "source_sha256": "363f9812973e8026ba786a7eccee4e4d63b45338204edb349b6c04d739c44331",
+      "source_size_px": [
+        7380,
+        6378
+      ]
+    },
+    "F2/state.png": {
+      "axes": [
+        0.3948233361,
+        0.0139116203,
+        0.9071487264,
+        0.887888707
+      ],
+      "crop": [
+        0.0220867209,
+        0.0467231107,
+        0.1869918699,
+        0.2383192223
+      ],
+      "crop_px": [
+        163,
+        298,
+        1380,
+        1520
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "9d2bd049fef6bf86ff5e378d7245409085d85137c0688fdb5cb2efe4c49920ee",
+      "size_px": [
+        1217,
+        1222
+      ],
+      "source": "approved/figures/fig_main_performance_main_2026_10_04_15_39_01.pdf",
+      "source_sha256": "363f9812973e8026ba786a7eccee4e4d63b45338204edb349b6c04d739c44331",
+      "source_size_px": [
+        7380,
+        6378
+      ],
+      "scale": {
+        "crop": [
+          481,
+          17,
+          1104,
+          1085
+        ],
+        "yticks": [
+          [
+            0.015917602996254682,
+            "1.00"
+          ],
+          [
+            0.23735955056179775,
+            "0.95"
+          ],
+          [
+            0.45786516853932585,
+            "0.90"
+          ],
+          [
+            0.6788389513108615,
+            "0.85"
+          ],
+          [
+            0.8993445692883895,
+            "0.80"
+          ]
+        ],
+        "xticks": [
+          [
+            0.2479935794542536,
+            "Microglia"
+          ],
+          [
+            0.7463884430176565,
+            "HSC"
+          ]
+        ]
+      }
+    },
+    "F3/pca_hsc.png": {
+      "crop": [
+        0.4922491161,
+        0.7756948933,
+        1.0,
+        1.0
+      ],
+      "crop_px": [
+        3620,
+        4800,
+        7354,
+        6188
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "2542bd86599dfc66961a47622c7c7e5672453d4296fd5ce2be7cddb5b0b08d6e",
+      "size_px": [
+        3734,
+        1388
+      ],
+      "source": "approved/figures/fig_main_performance_oodmale_2026_10_04_15_39_01.pdf",
+      "source_sha256": "f20054e8ea65a4ae2f5db3b7d07b229f04245fe98da7759d14e697dc0bb02a0d",
+      "source_size_px": [
+        7354,
+        6188
+      ]
+    },
+    "F3/pca_mic.png": {
+      "crop": [
+        0.4922491161,
+        0.5462184874,
+        1.0,
+        0.7756948933
+      ],
+      "crop_px": [
+        3620,
+        3380,
+        7354,
+        4800
+      ],
+      "panel_letter_clip": [
+        0.4936089203,
+        0.5494505495,
+        0.5066630405,
+        0.578539108
+      ],
+      "panel_letter_clip_px": [
+        3630,
+        3400,
+        3726,
+        3580
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "ba75d5b44a8778f8515cdc8e3be2283d20b25ef070c78752512876ac932f66b4",
+      "size_px": [
+        3734,
+        1420
+      ],
+      "source": "approved/figures/fig_main_performance_oodmale_2026_10_04_15_39_01.pdf",
+      "source_sha256": "f20054e8ea65a4ae2f5db3b7d07b229f04245fe98da7759d14e697dc0bb02a0d",
+      "source_size_px": [
+        7354,
+        6188
+      ]
+    },
+    "F3/scatter_hsc.png": {
+      "crop": [
+        0.0,
+        0.7756948933,
+        0.4922491161,
+        1.0
+      ],
+      "crop_px": [
+        0,
+        4800,
+        3620,
+        6188
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "7782a7df835b3c09b13650d204914e798afc3a8a672d4f4c735a0b2c188dbed1",
+      "size_px": [
+        3620,
+        1388
+      ],
+      "source": "approved/figures/fig_main_performance_oodmale_2026_10_04_15_39_01.pdf",
+      "source_sha256": "f20054e8ea65a4ae2f5db3b7d07b229f04245fe98da7759d14e697dc0bb02a0d",
+      "source_size_px": [
+        7354,
+        6188
+      ]
+    },
+    "F3/scatter_mic.png": {
+      "crop": [
+        0.0,
+        0.5462184874,
+        0.4922491161,
+        0.7756948933
+      ],
+      "crop_px": [
+        0,
+        3380,
+        3620,
+        4800
+      ],
+      "panel_letter_clip": [
+        0.0108784335,
+        0.5494505495,
+        0.0322273593,
+        0.578539108
+      ],
+      "panel_letter_clip_px": [
+        80,
+        3400,
+        237,
+        3580
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "53d7c6dbadc2d31993511d2f386c633dd83687c0ac03a7cf82b1586cda0cff80",
+      "size_px": [
+        3620,
+        1420
+      ],
+      "source": "approved/figures/fig_main_performance_oodmale_2026_10_04_15_39_01.pdf",
+      "source_sha256": "f20054e8ea65a4ae2f5db3b7d07b229f04245fe98da7759d14e697dc0bb02a0d",
+      "source_size_px": [
+        7354,
+        6188
+      ]
+    },
+    "F3/state.png": {
+      "axes": [
+        0.3793532338,
+        0.009751773,
+        0.8938640133,
+        0.8692375887
+      ],
+      "crop": [
+        0.0087027468,
+        0.0665804783,
+        0.1726951319,
+        0.2488687783
+      ],
+      "crop_px": [
+        64,
+        412,
+        1270,
+        1540
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "fb44fba96fc0455d2121e342f089f9e8291074aaa05b7ea57c8cd6ea579cce20",
+      "size_px": [
+        1206,
+        1128
+      ],
+      "source": "approved/figures/fig_main_performance_oodmale_2026_10_04_15_39_01.pdf",
+      "source_sha256": "f20054e8ea65a4ae2f5db3b7d07b229f04245fe98da7759d14e697dc0bb02a0d",
+      "source_size_px": [
+        7354,
+        6188
+      ],
+      "scale": {
+        "crop": [
+          457,
+          11,
+          1078,
+          981
+        ],
+        "yticks": [
+          [
+            0.07061855670103093,
+            "1.00"
+          ],
+          [
+            0.3716494845360825,
+            "0.95"
+          ],
+          [
+            0.6721649484536083,
+            "0.90"
+          ],
+          [
+            0.972680412371134,
+            "0.85"
+          ]
+        ],
+        "xticks": [
+          [
+            0.24879227053140096,
+            "Microglia"
+          ],
+          [
+            0.7455716586151369,
+            "HSC"
+          ]
+        ]
+      }
+    },
+    "F4/cosine.png": {
+      "axes": [
+        0.3435185185,
+        0.0335877863,
+        0.9462962963,
+        0.8610687023
+      ],
+      "crop": [
+        0.2336903603,
+        0.2955746367,
+        0.3839198776,
+        0.5118890357
+      ],
+      "crop_px": [
+        1680,
+        1790,
+        2760,
+        3100
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "4127e9e68fcfc933b5f3a4860c249c54f4027b5e2e4f0cd0f970309cfb438369",
+      "size_px": [
+        1080,
+        1310
+      ],
+      "source": "approved/figures/fig_main_performance_oodfemale_2026_10_04_15_39_01.pdf",
+      "source_sha256": "d92f1cb4b9b9d41fd43c32d3c45314098fce477b9b740ee30393358d1a96f755",
+      "source_size_px": [
+        7189,
+        6056
+      ],
+      "scale": {
+        "crop": [
+          371,
+          44,
+          1022,
+          1128
+        ],
+        "yticks": [
+          [
+            0.10747232472324723,
+            "0.8"
+          ],
+          [
+            0.25691881918819187,
+            "0.6"
+          ],
+          [
+            0.40682656826568264,
+            "0.4"
+          ],
+          [
+            0.5558118081180812,
+            "0.2"
+          ],
+          [
+            0.7061808118081181,
+            "0.0"
+          ],
+          [
+            0.8556273062730627,
+            "−0.2"
+          ]
+        ],
+        "xticks": [
+          [
+            0.24807987711213517,
+            "Microglia"
+          ],
+          [
+            0.7457757296466974,
+            "HSC"
+          ]
+        ]
+      }
+    },
+    "F4/pca_hsc.png": {
+      "crop": [
+        0.4972875226,
+        0.7727873184,
+        1.0,
+        1.0
+      ],
+      "crop_px": [
+        3575,
+        4680,
+        7189,
+        6056
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "90952bc111786968aae9bcc905e316825a36f7a791c30c2acab5f8439c68d76b",
+      "size_px": [
+        3614,
+        1376
+      ],
+      "source": "approved/figures/fig_main_performance_oodfemale_2026_10_04_15_39_01.pdf",
+      "source_sha256": "d92f1cb4b9b9d41fd43c32d3c45314098fce477b9b740ee30393358d1a96f755",
+      "source_size_px": [
+        7189,
+        6056
+      ]
+    },
+    "F4/pca_mic.png": {
+      "crop": [
+        0.4972875226,
+        0.5416116248,
+        1.0,
+        0.7727873184
+      ],
+      "crop_px": [
+        3575,
+        3280,
+        7189,
+        4680
+      ],
+      "panel_letter_clip": [
+        0.5049380999,
+        0.5449141347,
+        0.5125886771,
+        0.569682959
+      ],
+      "panel_letter_clip_px": [
+        3630,
+        3300,
+        3685,
+        3450
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "ce8c24ebf8387a08a9dc9450f5aeb92340595d80a5cfc4d5b64667e09d2f518d",
+      "size_px": [
+        3614,
+        1400
+      ],
+      "source": "approved/figures/fig_main_performance_oodfemale_2026_10_04_15_39_01.pdf",
+      "source_sha256": "d92f1cb4b9b9d41fd43c32d3c45314098fce477b9b740ee30393358d1a96f755",
+      "source_size_px": [
+        7189,
+        6056
+      ]
+    },
+    "F4/scatter_hsc.png": {
+      "crop": [
+        0.0,
+        0.7727873184,
+        0.4972875226,
+        1.0
+      ],
+      "crop_px": [
+        0,
+        4680,
+        3575,
+        6056
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "e9ad3113dd3dfe445aa2a07b5bd5dbf282b08df3255640a208628953483f6cbb",
+      "size_px": [
+        3575,
+        1376
+      ],
+      "source": "approved/figures/fig_main_performance_oodfemale_2026_10_04_15_39_01.pdf",
+      "source_sha256": "d92f1cb4b9b9d41fd43c32d3c45314098fce477b9b740ee30393358d1a96f755",
+      "source_size_px": [
+        7189,
+        6056
+      ]
+    },
+    "F4/scatter_mic.png": {
+      "crop": [
+        0.0,
+        0.5416116248,
+        0.4972875226,
+        0.7727873184
+      ],
+      "crop_px": [
+        0,
+        3280,
+        3575,
+        4680
+      ],
+      "panel_letter_clip": [
+        0.0034775351,
+        0.5449141347,
+        0.0223953262,
+        0.569682959
+      ],
+      "panel_letter_clip_px": [
+        25,
+        3300,
+        161,
+        3450
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "0a69a0de3c7715c2bd882dc406b0b9441d08b570f7a02d3c64754f301235fc76",
+      "size_px": [
+        3575,
+        1400
+      ],
+      "source": "approved/figures/fig_main_performance_oodfemale_2026_10_04_15_39_01.pdf",
+      "source_sha256": "d92f1cb4b9b9d41fd43c32d3c45314098fce477b9b740ee30393358d1a96f755",
+      "source_size_px": [
+        7189,
+        6056
+      ]
+    },
+    "F4/state.png": {
+      "axes": [
+        0.3688046647,
+        0.0177570093,
+        0.9358600583,
+        0.8691588785
+      ],
+      "crop": [
+        0.018222284,
+        0.0597754293,
+        0.1613576297,
+        0.2364597094
+      ],
+      "crop_px": [
+        131,
+        362,
+        1160,
+        1432
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "22f6aab2c489c3fc69f88c03c86e14e75376cda9d3527cdeab3252ad655265ba",
+      "size_px": [
+        1029,
+        1070
+      ],
+      "source": "approved/figures/fig_main_performance_oodfemale_2026_10_04_15_39_01.pdf",
+      "source_sha256": "d92f1cb4b9b9d41fd43c32d3c45314098fce477b9b740ee30393358d1a96f755",
+      "source_size_px": [
+        7189,
+        6056
+      ],
+      "scale": {
+        "crop": [
+          379,
+          19,
+          963,
+          930
+        ],
+        "yticks": [
+          [
+            0.04445664105378705,
+            "1.0"
+          ],
+          [
+            0.40779363336992314,
+            "0.9"
+          ],
+          [
+            0.7727771679473107,
+            "0.8"
+          ]
+        ],
+        "xticks": [
+          [
+            0.24914383561643835,
+            "Microglia"
+          ],
+          [
+            0.7457191780821918,
+            "HSC"
+          ]
+        ]
+      }
+    },
+    "F5/pca_hsc.png": {
+      "crop": [
+        0.5029907558,
+        0.7724028549,
+        1.0,
+        1.0
+      ],
+      "crop_px": [
+        3700,
+        4870,
+        7356,
+        6305
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "454887205a4c68c6796a5f23362bca12f15a75c45bbbdb6cbaedd0eb4e2b2b8d",
+      "size_px": [
+        3656,
+        1435
+      ],
+      "source": "approved/figures/fig_main_performance_main_rejuvenation_2026_10_04_15_39_01.pdf",
+      "source_sha256": "4652b8d49e51fde8d2ff3410471893a8ae8dabf34aa9bbcfab5b405323538355",
+      "source_size_px": [
+        7356,
+        6305
+      ]
+    },
+    "F5/pca_mic.png": {
+      "crop": [
+        0.5029907558,
+        0.537668517,
+        1.0,
+        0.7724028549
+      ],
+      "crop_px": [
+        3700,
+        3390,
+        7356,
+        4870
+      ],
+      "panel_letter_clip": [
+        0.5097879282,
+        0.5392545599,
+        0.523382273,
+        0.5670103093
+      ],
+      "panel_letter_clip_px": [
+        3750,
+        3400,
+        3850,
+        3575
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "28522a072e6059f628e860924adadb300c44344141b7974e731a3db6d2ca99bc",
+      "size_px": [
+        3656,
+        1480
+      ],
+      "source": "approved/figures/fig_main_performance_main_rejuvenation_2026_10_04_15_39_01.pdf",
+      "source_sha256": "4652b8d49e51fde8d2ff3410471893a8ae8dabf34aa9bbcfab5b405323538355",
+      "source_size_px": [
+        7356,
+        6305
+      ]
+    },
+    "F5/scatter_hsc.png": {
+      "crop": [
+        0.0,
+        0.7724028549,
+        0.5029907558,
+        1.0
+      ],
+      "crop_px": [
+        0,
+        4870,
+        3700,
+        6305
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "f4855185e075ef24fbf8a8015963ea9367118ef034c99651563f5676d1f078e7",
+      "size_px": [
+        3700,
+        1435
+      ],
+      "source": "approved/figures/fig_main_performance_main_rejuvenation_2026_10_04_15_39_01.pdf",
+      "source_sha256": "4652b8d49e51fde8d2ff3410471893a8ae8dabf34aa9bbcfab5b405323538355",
+      "source_size_px": [
+        7356,
+        6305
+      ]
+    },
+    "F5/scatter_mic.png": {
+      "crop": [
+        0.0,
+        0.537668517,
+        0.5029907558,
+        0.7724028549
+      ],
+      "crop_px": [
+        0,
+        3390,
+        3700,
+        4870
+      ],
+      "panel_letter_clip": [
+        0.0074768896,
+        0.5392545599,
+        0.0280043502,
+        0.5670103093
+      ],
+      "panel_letter_clip_px": [
+        55,
+        3400,
+        206,
+        3575
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "7de4c89824bb7863d7850a40268f4dd001de2ab178c5c54bd59aade0195c6656",
+      "size_px": [
+        3700,
+        1480
+      ],
+      "source": "approved/figures/fig_main_performance_main_rejuvenation_2026_10_04_15_39_01.pdf",
+      "source_sha256": "4652b8d49e51fde8d2ff3410471893a8ae8dabf34aa9bbcfab5b405323538355",
+      "source_size_px": [
+        7356,
+        6305
+      ]
+    },
+    "F5/state.png": {
+      "axes": [
+        0.3879018613,
+        0.0219298246,
+        0.9153976311,
+        0.8771929825
+      ],
+      "crop": [
+        0.0097879282,
+        0.0586835845,
+        0.1704730832,
+        0.2394924663
+      ],
+      "crop_px": [
+        72,
+        370,
+        1254,
+        1510
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "3686058461ce900536fccde54723d0fb5c93713475abb942884da0e3f0baec5d",
+      "size_px": [
+        1182,
+        1140
+      ],
+      "source": "approved/figures/fig_main_performance_main_rejuvenation_2026_10_04_15_39_01.pdf",
+      "source_sha256": "4652b8d49e51fde8d2ff3410471893a8ae8dabf34aa9bbcfab5b405323538355",
+      "source_size_px": [
+        7356,
+        6305
+      ],
+      "scale": {
+        "crop": [
+          459,
+          25,
+          1082,
+          1000
+        ],
+        "yticks": [
+          [
+            0.021025641025641025,
+            "1.00"
+          ],
+          [
+            0.24358974358974358,
+            "0.95"
+          ],
+          [
+            0.4666666666666667,
+            "0.90"
+          ],
+          [
+            0.6892307692307692,
+            "0.85"
+          ],
+          [
+            0.9123076923076923,
+            "0.80"
+          ]
+        ],
+        "xticks": [
+          [
+            0.2479935794542536,
+            "Microglia"
+          ],
+          [
+            0.7463884430176565,
+            "HSC"
+          ]
+        ]
+      }
+    },
+    "S10/pca_hsc.png": {
+      "crop": [
+        0.4895104895,
+        0.7850609756,
+        1.0,
+        1.0
+      ],
+      "crop_px": [
+        2940,
+        4120,
+        6006,
+        5248
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "8807642332f1bb53f8a8d8d191ebddc0cd4bb307fb3dd15e0b2cb2927389bf5a",
+      "size_px": [
+        3066,
+        1128
+      ],
+      "source": "approved/figures/fig_supple_female_model_female_only_2026_09_24_14_41_55.pdf",
+      "source_sha256": "16be46701b10af834f4756a5f05b550f7b57b2cba48da0732b7f2fb0496ad0ce",
+      "source_size_px": [
+        6006,
+        5248
+      ]
+    },
+    "S10/pca_mic.png": {
+      "crop": [
+        0.4895104895,
+        0.5621189024,
+        1.0,
+        0.7850609756
+      ],
+      "crop_px": [
+        2940,
+        2950,
+        6006,
+        4120
+      ],
+      "panel_letter_clip": [
+        0.4921744922,
+        0.565929878,
+        0.506993007,
+        0.597179878
+      ],
+      "panel_letter_clip_px": [
+        2956,
+        2970,
+        3045,
+        3134
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "6d475a879bb01ee09d5365125409fd25ae0c15b56d8ed97b9d27affb58ea2027",
+      "size_px": [
+        3066,
+        1170
+      ],
+      "source": "approved/figures/fig_supple_female_model_female_only_2026_09_24_14_41_55.pdf",
+      "source_sha256": "16be46701b10af834f4756a5f05b550f7b57b2cba48da0732b7f2fb0496ad0ce",
+      "source_size_px": [
+        6006,
+        5248
+      ]
+    },
+    "S10/scatter_hsc.png": {
+      "crop": [
+        0.0,
+        0.7850609756,
+        0.4895104895,
+        1.0
+      ],
+      "crop_px": [
+        0,
+        4120,
+        2940,
+        5248
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "613cfab81b2a4f5057302993ddb6b4e626d725346c0c1e8d346cdd131f94288f",
+      "size_px": [
+        2940,
+        1128
+      ],
+      "source": "approved/figures/fig_supple_female_model_female_only_2026_09_24_14_41_55.pdf",
+      "source_sha256": "16be46701b10af834f4756a5f05b550f7b57b2cba48da0732b7f2fb0496ad0ce",
+      "source_size_px": [
+        6006,
+        5248
+      ]
+    },
+    "S10/scatter_mic.png": {
+      "crop": [
+        0.0,
+        0.5621189024,
+        0.4895104895,
+        0.7850609756
+      ],
+      "crop_px": [
+        0,
+        2950,
+        2940,
+        4120
+      ],
+      "panel_letter_clip": [
+        0.0013320013,
+        0.565929878,
+        0.0248085248,
+        0.5964176829
+      ],
+      "panel_letter_clip_px": [
+        8,
+        2970,
+        149,
+        3130
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "0fd5309874e210f98d37851695ee005bf3a95cc5445af6c39a3cfe42fb4c5363",
+      "size_px": [
+        2940,
+        1170
+      ],
+      "source": "approved/figures/fig_supple_female_model_female_only_2026_09_24_14_41_55.pdf",
+      "source_sha256": "16be46701b10af834f4756a5f05b550f7b57b2cba48da0732b7f2fb0496ad0ce",
+      "source_size_px": [
+        6006,
+        5248
+      ]
+    },
+    "S8/pca_hsc.png": {
+      "crop": [
+        0.4806565064,
+        0.7794202342,
+        1.0,
+        1.0
+      ],
+      "crop_px": [
+        2870,
+        4060,
+        5971,
+        5209
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "a46248a771e4e52d65bab0f7ac36fe7f647fe6758d55436e81a9ada527537a10",
+      "size_px": [
+        3101,
+        1149
+      ],
+      "source": "approved/figures/fig_supple_female_model_male_only_2026_09_24_14_41_55.pdf",
+      "source_sha256": "488be3db3db11f4409c5997dd861a8fa67d10ba7c6c96c37ddd679f1b8be5d0f",
+      "source_size_px": [
+        5971,
+        5209
+      ]
+    },
+    "S8/pca_mic.png": {
+      "crop": [
+        0.4806565064,
+        0.5509694759,
+        1.0,
+        0.7794202342
+      ],
+      "crop_px": [
+        2870,
+        2870,
+        5971,
+        4060
+      ],
+      "panel_letter_clip": [
+        0.4823312678,
+        0.5528892302,
+        0.4990788813,
+        0.5874448071
+      ],
+      "panel_letter_clip_px": [
+        2880,
+        2880,
+        2980,
+        3060
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "e813d8671ea45e66ac15e0946317f4e324f4d77d8eec6cff2f4db3a5a684f0b3",
+      "size_px": [
+        3101,
+        1190
+      ],
+      "source": "approved/figures/fig_supple_female_model_male_only_2026_09_24_14_41_55.pdf",
+      "source_sha256": "488be3db3db11f4409c5997dd861a8fa67d10ba7c6c96c37ddd679f1b8be5d0f",
+      "source_size_px": [
+        5971,
+        5209
+      ]
+    },
+    "S8/scatter_hsc.png": {
+      "crop": [
+        0.0,
+        0.7794202342,
+        0.4806565064,
+        1.0
+      ],
+      "crop_px": [
+        0,
+        4060,
+        2870,
+        5209
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "14ae29b8126635ce5674c562228fd2f0ce702954c90d583f4d13506fc76dfaaf",
+      "size_px": [
+        2870,
+        1149
+      ],
+      "source": "approved/figures/fig_supple_female_model_male_only_2026_09_24_14_41_55.pdf",
+      "source_sha256": "488be3db3db11f4409c5997dd861a8fa67d10ba7c6c96c37ddd679f1b8be5d0f",
+      "source_size_px": [
+        5971,
+        5209
+      ]
+    },
+    "S8/scatter_mic.png": {
+      "crop": [
+        0.0,
+        0.5509694759,
+        0.4806565064,
+        0.7794202342
+      ],
+      "crop_px": [
+        0,
+        2870,
+        2870,
+        4060
+      ],
+      "panel_letter_clip": [
+        0.0035169988,
+        0.5590324438,
+        0.0278010384,
+        0.5857170282
+      ],
+      "panel_letter_clip_px": [
+        21,
+        2912,
+        166,
+        3051
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "524b865ed6674735048a701370bbffdace46dd96f1159b2cfea1911be37e8ba1",
+      "size_px": [
+        2870,
+        1190
+      ],
+      "source": "approved/figures/fig_supple_female_model_male_only_2026_09_24_14_41_55.pdf",
+      "source_sha256": "488be3db3db11f4409c5997dd861a8fa67d10ba7c6c96c37ddd679f1b8be5d0f",
+      "source_size_px": [
+        5971,
+        5209
+      ]
+    },
+    "S9/pca_hsc.png": {
+      "crop": [
+        0.4472650348,
+        0.7792207792,
+        1.0,
+        1.0
+      ],
+      "crop_px": [
+        2960,
+        4080,
+        6618,
+        5236
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "1c46a64d533a6e3db6fb8e195a4c91297f8bf66564fab25a783ed708a81dc5da",
+      "size_px": [
+        3658,
+        1156
+      ],
+      "source": "approved/figures/fig_supple_female_model_male_and_young_female_inclusive_2026_09_24_14_41_55.pdf",
+      "source_sha256": "c79b2212f1c420694529614f963087a0202ade8daf686c5274b1028859da98ca",
+      "source_size_px": [
+        6618,
+        5236
+      ]
+    },
+    "S9/pca_mic.png": {
+      "crop": [
+        0.4472650348,
+        0.5481283422,
+        1.0,
+        0.7792207792
+      ],
+      "crop_px": [
+        2960,
+        2870,
+        6618,
+        4080
+      ],
+      "panel_letter_clip": [
+        0.4487760653,
+        0.5500381971,
+        0.46237534,
+        0.5817417876
+      ],
+      "panel_letter_clip_px": [
+        2970,
+        2880,
+        3060,
+        3046
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "8c98b9040b53e02e4bb7f29faef8562ede87cd2f6029ff5a5f7a6133e9f75ccc",
+      "size_px": [
+        3658,
+        1210
+      ],
+      "source": "approved/figures/fig_supple_female_model_male_and_young_female_inclusive_2026_09_24_14_41_55.pdf",
+      "source_sha256": "c79b2212f1c420694529614f963087a0202ade8daf686c5274b1028859da98ca",
+      "source_size_px": [
+        6618,
+        5236
+      ]
+    },
+    "S9/scatter_hsc.png": {
+      "crop": [
+        0.0,
+        0.7792207792,
+        0.4472650348,
+        1.0
+      ],
+      "crop_px": [
+        0,
+        4080,
+        2960,
+        5236
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "9b2715a017a602a8148b6b2cba29fd5058d235ee1e57a5ce35d0e38e50fd6841",
+      "size_px": [
+        2960,
+        1156
+      ],
+      "source": "approved/figures/fig_supple_female_model_male_and_young_female_inclusive_2026_09_24_14_41_55.pdf",
+      "source_sha256": "c79b2212f1c420694529614f963087a0202ade8daf686c5274b1028859da98ca",
+      "source_size_px": [
+        6618,
+        5236
+      ]
+    },
+    "S9/scatter_mic.png": {
+      "crop": [
+        0.0,
+        0.5481283422,
+        0.4472650348,
+        0.7792207792
+      ],
+      "crop_px": [
+        0,
+        2870,
+        2960,
+        4080
+      ],
+      "panel_letter_clip": [
+        0.0092172862,
+        0.5534759358,
+        0.0273496525,
+        0.5809778457
+      ],
+      "panel_letter_clip_px": [
+        61,
+        2898,
+        181,
+        3042
+      ],
+      "pixel_coordinates": "top-left, x1 and y1 exclusive",
+      "pixels": "native RGB /Img FlateDecode, no resampling",
+      "sha256": "dc630f3ef8ef0c6b1701cf17922d19874511d6a1ab1d3141743ccfc2bf934d2d",
+      "size_px": [
+        2960,
+        1210
+      ],
+      "source": "approved/figures/fig_supple_female_model_male_and_young_female_inclusive_2026_09_24_14_41_55.pdf",
+      "source_sha256": "c79b2212f1c420694529614f963087a0202ade8daf686c5274b1028859da98ca",
+      "source_size_px": [
+        6618,
+        5236
+      ]
+    },
+    "F8/change.png": {
+      "file": "fixed/F8/change.png",
+      "panel": "c",
+      "sha256": "488707c966f0b8f45bc5280e9ec405039b36d46387ce860edc9abaffaa03b72d",
+      "source_box_px": [
+        3,
+        1558,
+        1722,
+        3101
+      ],
+      "source_box_norm": [
+        0.000413907,
+        0.45356623,
+        0.237582781,
+        0.902765648
+      ],
+      "excluded": [
+        {
+          "letter": "c",
+          "pixel_box": [
+            48,
+            1596,
+            119,
+            1676
+          ],
+          "normalized_box": [
+            0.006622517,
+            0.464628821,
+            0.016418322,
+            0.487918486
+          ]
+        }
+      ],
+      "size": [
+        1719,
+        1543
+      ],
+      "source": "approved/figures/fig_main_forward_reverse_gene_overlap_2026_10_04_15_39_01.pdf",
+      "source_sha256": "8961597a3a1dda1f0a153c224aff754b141edb55a5af28d71f48fb0205fce6ae"
+    },
+    "F8/correlation_clamped.png": {
+      "file": "fixed/F8/correlation_clamped.png",
+      "panel": "d",
+      "sha256": "84c8d631ba88b3b5a333e0fbb2d8a303f5a8775d7dd6a67651317f0ab4e07578",
+      "source_box_px": [
+        1855,
+        1558,
+        3445,
+        3435
+      ],
+      "source_box_norm": [
+        0.255932671,
+        0.45356623,
+        0.475303532,
+        1.0
+      ],
+      "excluded": [
+        {
+          "letter": "d",
+          "pixel_box": [
+            1873,
+            1571,
+            1947,
+            1678
+          ],
+          "normalized_box": [
+            0.258416115,
+            0.457350801,
+            0.268625828,
+            0.488500728
+          ]
+        }
+      ],
+      "size": [
+        1590,
+        1877
+      ],
+      "source": "approved/figures/fig_main_forward_reverse_gene_overlap_2026_10_04_15_39_01.pdf",
+      "source_sha256": "8961597a3a1dda1f0a153c224aff754b141edb55a5af28d71f48fb0205fce6ae"
+    },
+    "F8/correlation_noclamp.png": {
+      "file": "fixed/F8/correlation_noclamp.png",
+      "panel": "e",
+      "sha256": "6b3526485bfc1e9f8d074a2f850a1a57b1192844c37cedc43fac823cc91cca92",
+      "source_box_px": [
+        3569,
+        1558,
+        5159,
+        3435
+      ],
+      "source_box_norm": [
+        0.4924117,
+        0.45356623,
+        0.711782561,
+        1.0
+      ],
+      "excluded": [
+        {
+          "letter": "e",
+          "pixel_box": [
+            3590,
+            1596,
+            3661,
+            1676
+          ],
+          "normalized_box": [
+            0.495309051,
+            0.464628821,
+            0.505104857,
+            0.487918486
+          ]
+        }
+      ],
+      "size": [
+        1590,
+        1877
+      ],
+      "source": "approved/figures/fig_main_forward_reverse_gene_overlap_2026_10_04_15_39_01.pdf",
+      "source_sha256": "8961597a3a1dda1f0a153c224aff754b141edb55a5af28d71f48fb0205fce6ae"
+    }
+  },
+  "templates": {
+    "F1": "cd62f2f4dfdf884d784a48c50ef1dad86941b368453f56b2497c4ecee4f5f73b",
+    "F6": "06898b71f930a15c8285376e844180c5b10f6b4c675372194bc72c88d0ba5b1b",
+    "S2": "885f22fd14fc169f2257331bdf815de9a47104f2f2fff5c864821af7fa47dd0a",
+    "S3": "a7c57b8b470aa7a25ccf7960d61aa33380b5d94da6a4c44d8cbf7092f1a56c23",
+    "S4": "a06b82fc0d071c1333ffcfd1aaef85dbc4e4c9c85aa54cbe86cd53cfbe1c3d82",
+    "S5": "cee08bf3b925915b5ed6e29e95131d6978a2d4de7f7f7a71c8f816389efb060e",
+    "S7": "6a9b18519db014b39edb335cfe598871003f0b0c828d88cbe70456195e88b8b6",
+    "S12": "b8e0fbec887f121fe23b7864abd240016defd6722be02857c1c0f15eab8d9214"
+  },
+  "artwork": {
+    "F1": "fig_main_overall_architecture_2026_10_03_13_29_19.pdf",
+    "F2": "fig_main_performance_main_2026_10_04_15_39_01.pdf",
+    "F3": "fig_main_performance_oodmale_2026_10_04_15_39_01.pdf",
+    "F4": "fig_main_performance_oodfemale_2026_10_04_15_39_01.pdf",
+    "F5": "fig_main_performance_main_rejuvenation_2026_10_04_15_39_01.pdf",
+    "F6": "gero_regulator_workflow.pdf",
+    "F7": "fig_main_networks_marked.pdf",
+    "F8": "fig_main_forward_reverse_gene_overlap_2026_10_04_15_39_01.pdf",
+    "S1": "supple_fig_gene_variance_distribution.pdf",
+    "S2": "supple_fig_data_processing_flow.pdf",
+    "S3": "supple_fig_hyperparameter_search.png",
+    "S4": "supple_fig_loss_mic.png",
+    "S5": "supple_fig_loss_hsc.png",
+    "S6": "supple_fig_kneedle_for_geroregulators.pdf",
+    "S7": "supple_fig_metric_description.pdf",
+    "S8": "fig_supple_female_model_male_only_2026_09_24_14_41_55.pdf",
+    "S9": "fig_supple_female_model_male_and_young_female_inclusive_2026_09_24_14_41_55.pdf",
+    "S10": "fig_supple_female_model_female_only_2026_09_24_14_41_55.pdf",
+    "S11": "fig_supple_variance_analysis_2026_10_02_11_47_31.pdf",
+    "S12": "GeroEngine_HSC_degree_preserving_rewiring.pdf"
+  },
+  "inputs": {
+    "F2": {
+      "trajectory_alignment": "F2-F5/Trajectory_Alignment_Main.svg",
+      "variance": "F2-F5/Variance_Denoising_Main.svg",
+      "lfc_variance": "F2-F5/LFC_Variance_Main.svg",
+      "gene_gene_cor": "F2-F5/Gene_Gene_Cor_Main.svg",
+      "mmd": "F2-F5/MMD_Main.svg"
+    },
+    "F3": {
+      "trajectory_alignment": "F2-F5/Trajectory_Alignment_OOD_Male.svg",
+      "variance": "F2-F5/Variance_Denoising_OOD_Male.svg",
+      "lfc_variance": "F2-F5/LFC_Variance_OOD_Male.svg",
+      "gene_gene_cor": "F2-F5/Gene_Gene_Cor_Age_Gen.svg",
+      "mmd": "F2-F5/MMD_Age_Gen.svg"
+    },
+    "F4": {
+      "trajectory_alignment": "F2-F5/Trajectory_Alignment_CrossSex.svg",
+      "variance": "F2-F5/Variance_Denoising_CrossSex.svg",
+      "lfc_variance": "F2-F5/LFC_Variance_CrossSex.svg",
+      "gene_gene_cor": "F2-F5/Gene_Gene_Cor_CrossSex_Gen.svg",
+      "mmd": "F2-F5/MMD_CrossSex_Gen.svg"
+    },
+    "F5": {
+      "trajectory_alignment": "F2-F5/Trajectory_Alignment_Rejuvenation.svg",
+      "variance": "F2-F5/Variance_Denoising_Rejuvenation.svg",
+      "lfc_variance": "F2-F5/LFC_Variance_Rejuvenation.svg",
+      "gene_gene_cor": "F2-F5/Gene_Gene_Cor_Rejuvenation.svg",
+      "mmd": "F2-F5/MMD_Rejuvenation.svg"
+    },
+    "S8": {
+      "trajectory_alignment": "S8/Trajectory_Alignment_CrossSex.svg",
+      "variance": "S8/Variance_Denoising_CrossSex.svg",
+      "lfc_variance": "S8/LFC_Variance_CrossSex.svg",
+      "gene_gene_cor": "S8/Gene_Gene_Cor_CrossSex_Gen.svg",
+      "mmd": "S8/MMD_CrossSex_Gen.svg",
+      "state_accuracy": "S8/State_Accuracy_CrossSex.svg"
+    },
+    "S9": {
+      "trajectory_alignment": "S9/Trajectory_Alignment_CrossSex.svg",
+      "variance": "S9/Variance_Denoising_CrossSex.svg",
+      "lfc_variance": "S9/LFC_Variance_CrossSex.svg",
+      "gene_gene_cor": "S9/Gene_Gene_Cor_CrossSex_Gen.svg",
+      "mmd": "S9/MMD_CrossSex_Gen.svg",
+      "state_accuracy": "S9/State_Accuracy_CrossSex.svg"
+    },
+    "S10": {
+      "trajectory_alignment": "S10/Trajectory_Alignment_CrossSex.svg",
+      "variance": "S10/Variance_Denoising_CrossSex.svg",
+      "lfc_variance": "S10/LFC_Variance_CrossSex.svg",
+      "gene_gene_cor": "S10/Gene_Gene_Cor_CrossSex_Gen.svg",
+      "mmd": "S10/MMD_CrossSex_Gen.svg",
+      "state_accuracy": "S10/State_Accuracy_CrossSex.svg"
+    },
+    "S1": [
+      "S1A/HVG_Variance_Distribution.png",
+      "S1B/HVG_Variance_Distribution.png"
+    ],
+    "S11": [
+      "S11/figures/01_Donor_variance_original.png",
+      "S11/figures/02_Donor_variance_equalized.png",
+      "S11/figures/03_Depth_sensitivity_Microglia.png",
+      "S11/figures/04_Depth_sensitivity_HSC.png"
+    ],
+    "S6": [
+      "S6/Elbow_Microglia_Up.png",
+      "S6/Elbow_Microglia_Down.png",
+      "S6/Elbow_HSC_Up.png",
+      "S6/Elbow_HSC_Down.png"
+    ],
+    "F8": [
+      "F8/Forward_Reverse_Target_Overlap_Clamped.png",
+      "F8/Forward_Reverse_Target_Overlap_NoClamp.png"
+    ],
+    "F7": {
+      "pdf": "F7/GeroNetwork_final.pdf",
+      "svg": "F7/GeroNetwork_final.svg",
+      "png": "F7/GeroNetwork_final.png"
+    }
+  }
+}

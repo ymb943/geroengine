@@ -1,0 +1,32 @@
+cff-version: "1.2.0"
+message: "Please cite the GeroEngine article and specify the software release or commit you used."
+type: software
+title: "GeroEngine"
+authors:
+  - family-names: "Bhak"
+    given-names: "Youngmin"
+  - family-names: "Jeon"
+    given-names: "Sungwon"
+  - family-names: "Bhak"
+    given-names: "Jong"
+license: MIT
+repository-code: "https://github.com/ymb943/geroengine"
+keywords:
+  - "Single-cell RNA sequencing (scRNA-seq)"
+  - "Variational autoencoder"
+  - "Generative trajectory simulation"
+  - "Cellular aging"
+  - "Gene regulatory networks"
+  - "Age-associated expression changes"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Bhak"
+      given-names: "Youngmin"
+    - family-names: "Jeon"
+      given-names: "Sungwon"
+    - family-names: "Bhak"
+      given-names: "Jong"
+  title: "GeroEngine simulates age-associated single-cell gene expression changes in microglia and hematopoietic stem cells from male mice"
+  journal: "GeroScience"
+  status: in-press

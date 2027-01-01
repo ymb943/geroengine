@@ -1,0 +1,138 @@
+{
+  "scope": "Current supplied code plus saved-data completion. This new release does not amend old source/training/result locks. Refreshed 2026-09-20 after approved display-only figure changes (palette observation dots; opaque-white outline bar borders; config-driven classic opt-in). No metric, loader, or selection logic changed. Refreshed again 2026-09-20 (late) for the female example display update: mouse-ID file names and square_shared PCA layout; display only. Refreshed 2026-09-24 for the classic manifolds_scatters layout flag (pca_panel_layout); female behavior unchanged. Refreshed 2026-09-24 for female example titles (classic-pattern suptitle + arm line, R^2/r kept) and clear_suptitle_overlap; display only. Refreshed 2026-09-29 for the manuscript figure-label revision: display strings moved to figures/research_geroengine_figures_labels.py (now pinned), mathtext.default regular, female S-Fig. 8-10 shift-variance axis option (female_lfc_layout), and the current server config/run/base/main/female_adapter (depth_variance/dimorphism/supplementary routes). No metric, loader, selection, or completion logic changed. Refreshed 2026-10-01 for the female shift-variance broken y-axis: guarded break window (linear fallback when no gap), female top headroom, and the drawn layout recorded in PANEL_COVERAGE/figure_manifest; figures__all broken-axis limits unchanged. Display only. Refreshed 2026-10-03 for the statistical-annotations switch (classic routes) and the paired_contrasts table mode: config/base/main/lib_base entries; female completion logic unchanged. Refreshed 2026-10-04 (see migrations[-1]). Refreshed 2026-10-04b (see migrations[-1]). Refreshed 2026-12-18 for the reviewed publication labels and the revision_labels dispatch. See migrations[-1] for the pre-existing display-file mismatch.",
+  "files": {
+    "inference/research_geroengine_inference_female_completion.py": "e3846dba02b458ea1615426461041e0d6d95f2b7671c9d6f095eafff4b436b6b",
+    "research_geroengine_stats.py": "37e047a91ef79f8330f83d254818d3df344b00591009a2ac0fb2d0a0c3167601",
+    "figures/research_geroengine_figures_config.py": "d90e6d3cdb42514e729f25fd33c290ec19623da36e90810894d80f8b1e218af1",
+    "figures/research_geroengine_figures_run.py": "eb84fa22af1a37c5bb39ad280e12c053ad0b893a8f40d584cf2a2a8c8f2d247c",
+    "figures/research_geroengine_figures_female_adapter.py": "00f06fbd63cfab5b9085ca3184d3235de978ac310116481e271350aef3dc5e9e",
+    "figures/research_geroengine_figures_gene_gene_cor.py": "2c072d1e2818f5296d3ddd5f2640fed83c9f1471250c36adb0a96f7d9323635c",
+    "figures/research_geroengine_figures_lib_base.py": "a1abd9e3a38c1ebc3fcbf080c6daff26f88b7bc415212408d8a8517827849401",
+    "figures/research_geroengine_figures_manifold.py": "e9fedd95719e9e3451d26f37f62d7278ae8c4b279a683193a3ec5dc0d4ff81fe",
+    "figures/research_geroengine_figures_correlation_scatter.py": "4153ef5ae5a75de87ff51e5ed48f73ad2fa14c484b67035d3a34a90c039d579b",
+    "figures/research_geroengine_figures_base.py": "a05c2f4f518f402988e5475e17f5878d69a53c42b9d4442069df5fd87f8c2f5f",
+    "figures/research_geroengine_figures_main.py": "a19e2338278d9ea54baa93932d7cf40eae87771a41306243fd6f2311f1947d7f",
+    "figures/research_geroengine_figures_state_accuracy.py": "a6b135cd27681de018d10b57dd7ddc36ebdbbb2b3cbd25337f55d2a2d45877bb",
+    "figures/research_geroengine_figures_trajectory_alignment.py": "dd70c7dd42467a3b9372fa31cb39944fe4dc967b29178f5641ec1cd3b50b2bae",
+    "figures/research_geroengine_figures_variance.py": "7afdb61b63a4045bc98500b3686caddfc0cc284527b28feaf62130aeebeb057b",
+    "figures/research_geroengine_figures_lfc_variance.py": "8e04100c1c4f27514774f5ae0d8a385714ebeceea1db0a0ae7bc061cf683812b",
+    "figures/research_geroengine_figures_mmd.py": "5c913f17434a36257ae5c2bb5c5aea2b23bb12d4eae10f428578ebf35acce6ca",
+    "figures/research_geroengine_figures_labels.py": "23661ee5e2139afc9b64095e1f0724c320661b336352b60e39f64b9194b7eff9"
+  },
+  "migrations": [
+    {
+      "date": "2026-10-04",
+      "reason": "display-only switches for the statistical-presentation revision; female completion/metric logic unchanged",
+      "regression": "figures__all default flags: 30/30 panels unchanged vs previous run; female LFC panel unchanged (synthetic)",
+      "files": {
+        "figures/research_geroengine_figures_config.py": {
+          "old": "d73bba9723155d9dc5eed47bbd31d2c3f014ee9d703008411604066e8e302f99",
+          "new": "b2d67521a1d18e59a763e4f89ec102f73b0255e0ba03760686b7ddea3976f68e",
+          "change": "new string fields: statistical_annotations, display_errorbar_mode, contrast_*"
+        },
+        "figures/research_geroengine_figures_gene_gene_cor.py": {
+          "old": "185d7a219f87fefbb701554b5693083cc03834bdb58b3ae77765c0bdaeea6f5c",
+          "new": "36c6dfc5f9c405359c5ffa9bff95108b62b929a4682d8ef4152043328b04f666",
+          "change": "errorbar kwargs via helper; disable_errorbars precedence kept"
+        },
+        "figures/research_geroengine_figures_lib_base.py": {
+          "old": "e4d16fd2f9cb57557c2d9cee2b01c8124ffaa3406d2f86c9f85f60377698eaee",
+          "new": "6c8b7469d0b37acc13866a3497ffb89e1b663b86d5fb6b4c202f381bcaf34aa8",
+          "change": "global annotation switch (global False wins) and errorbar_kwargs helper; defaults reproduce historical output"
+        },
+        "figures/research_geroengine_figures_base.py": {
+          "old": "8b36715208410ca5b8166561ddd4efec68a26298064ddd4700dd4657b4de8c66",
+          "new": "2accbb1fe91fc89be8079e205a2104fa10a00bf4dcd0054fc0abd9b65ed9f7c6",
+          "change": "validation/propagation of the two display switches and contrast settings"
+        },
+        "figures/research_geroengine_figures_variance.py": {
+          "old": "dda9b3851a5ad5cda9bb28d325e91828bdc46f67508f484adcda6da65eba2d87",
+          "new": "a5b1deedf97ed05f98213891b1a17ca2f20003e6a1b1be0b5e6a70a61ab6ba2c",
+          "change": "sns.barplot(**self.errorbar_kwargs()); default legacy = unchanged interval"
+        },
+        "figures/research_geroengine_figures_lfc_variance.py": {
+          "old": "540e91e799f1cc099a23bf12f3d4f21c183e173e6a57ed4f9c9a75f941eb24b3",
+          "new": "f4882c1bf0c916f77d18f7d58d5fc1cb059f375f954384f485b3d757488f3294",
+          "change": "sns.barplot(**self.errorbar_kwargs()); default legacy = unchanged interval"
+        },
+        "figures/research_geroengine_figures_mmd.py": {
+          "old": "c2257e176a3b14820aad544b331642616c4a9d3bf36fe17e17d8f3b8faa9ec79",
+          "new": "30633df507a385dc4f6a512eb78debc63a44c7695cecb7836720128a0425bcdd",
+          "change": "sns.barplot(**self.errorbar_kwargs()); default legacy = unchanged interval"
+        }
+      }
+    },
+    {
+      "date": "2026-10-04b",
+      "reason": "GPT final-review corrective patch: interval-endpoint protection, per-instance interval pins, figure manifest, gated paired_contrasts release",
+      "regression": "figures__all default flags vs the 2026-10-03 server tree (seeded renders): 14/30 identical, 15/30 within the baseline's own bootstrap-interval noise floor, 1 panel (Gene_Gene_Cor_Main) visually identical with 0.44% pixel noise; female LFC/variance subclasses unchanged (explicit legacy pin)",
+      "files": {
+        "figures/research_geroengine_figures_config.py": {
+          "old": "b2d67521a1d18e59a763e4f89ec102f73b0255e0ba03760686b7ddea3976f68e",
+          "new": "2495adee390decb82097cceaa7ab9c5245b7debb3ce1831ada132e63d632643c",
+          "change": "contrast_design_sidecar, contrast_enable_nb fields"
+        },
+        "figures/research_geroengine_figures_run.py": {
+          "old": "3431c8e1a35eb25bc5fa95904d284ed2412690becf0fd73c7d4be528930f47e5",
+          "new": "eb84fa22af1a37c5bb39ad280e12c053ad0b893a8f40d584cf2a2a8c8f2d247c",
+          "change": "female bar subclasses pin display_errorbar_mode='legacy'; FiguresAllCommand writes figure_manifest.json; classic commands keep self.figure"
+        },
+        "figures/research_geroengine_figures_gene_gene_cor.py": {
+          "old": "36c6dfc5f9c405359c5ffa9bff95108b62b929a4682d8ef4152043328b04f666",
+          "new": "2c072d1e2818f5296d3ddd5f2640fed83c9f1471250c36adb0a96f7d9323635c",
+          "change": "ensure_ylim_covers_intervals (no change in legacy mode)"
+        },
+        "figures/research_geroengine_figures_lib_base.py": {
+          "old": "6c8b7469d0b37acc13866a3497ffb89e1b663b86d5fb6b4c202f381bcaf34aa8",
+          "new": "a1abd9e3a38c1ebc3fcbf080c6daff26f88b7bc415212408d8a8517827849401",
+          "change": "errorbar_mode()/errorbar_description(), drawn-interval extent helpers, ensure_ylim_covers_intervals (no-op in legacy/none), legacy save path records files"
+        },
+        "figures/research_geroengine_figures_base.py": {
+          "old": "2accbb1fe91fc89be8079e205a2104fa10a00bf4dcd0054fc0abd9b65ed9f7c6",
+          "new": "a05c2f4f518f402988e5475e17f5878d69a53c42b9d4442069df5fd87f8c2f5f",
+          "change": "contrast_enable_nb validation"
+        },
+        "figures/research_geroengine_figures_variance.py": {
+          "old": "a5b1deedf97ed05f98213891b1a17ca2f20003e6a1b1be0b5e6a70a61ab6ba2c",
+          "new": "7afdb61b63a4045bc98500b3686caddfc0cc284527b28feaf62130aeebeb057b",
+          "change": "ensure_ylim_covers_intervals after set_ylim (no change in legacy mode)"
+        },
+        "figures/research_geroengine_figures_lfc_variance.py": {
+          "old": "f4882c1bf0c916f77d18f7d58d5fc1cb059f375f954384f485b3d757488f3294",
+          "new": "8e04100c1c4f27514774f5ae0d8a385714ebeceea1db0a0ae7bc061cf683812b",
+          "change": "interval endpoint checks on both broken-axis segments (no change in legacy mode)"
+        },
+        "figures/research_geroengine_figures_mmd.py": {
+          "old": "30633df507a385dc4f6a512eb78debc63a44c7695cecb7836720128a0425bcdd",
+          "new": "5c913f17434a36257ae5c2bb5c5aea2b23bb12d4eae10f428578ebf35acce6ca",
+          "change": "interval endpoint checks on split/single axes (no change in legacy mode)"
+        }
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "reason": "B99 figure wording, B102 rendering route. Preserve the October digests and the uploaded display-module digest separately.",
+      "regression": "Checked source hashes for the 17 files. Only config, main and display labels are repinned. The B102 command reads the frozen female donor tables. No training, predictor, metric or female completion code changed. No historical output or training lock was edited.",
+      "files": {
+        "figures/research_geroengine_figures_config.py": {
+          "old": "2495adee390decb82097cceaa7ab9c5245b7debb3ce1831ada132e63d632643c",
+          "supplied_sha256": "2495adee390decb82097cceaa7ab9c5245b7debb3ce1831ada132e63d632643c",
+          "new": "d90e6d3cdb42514e729f25fd33c290ec19623da36e90810894d80f8b1e218af1",
+          "change": "New optional revision_labels argument fields with empty defaults."
+        },
+        "figures/research_geroengine_figures_main.py": {
+          "old": "3217eddb4ce9263ea30cab1718022bb99426c3f0a92b9e12fe9eb656dbb76873",
+          "supplied_sha256": "3217eddb4ce9263ea30cab1718022bb99426c3f0a92b9e12fe9eb656dbb76873",
+          "new": "a19e2338278d9ea54baa93932d7cf40eae87771a41306243fd6f2311f1947d7f",
+          "change": "Isolated dispatch for revision_labels. The female_arms_crosssex command has not changed."
+        },
+        "figures/research_geroengine_figures_labels.py": {
+          "old": "4966484b3e0ddaa595810a44858ab8e854d7990fc1a95d975b7ededcbf6002d4",
+          "supplied_sha256": "aa7f62fa7c9b64f40e7c998a92f2fd17d5e77ff38734d75a8b6d42687afe439a",
+          "new": "23661ee5e2139afc9b64095e1f0724c320661b336352b60e39f64b9194b7eff9",
+          "change": "Updated visible text for the reviewed panels. The supplied display module already differed from the October digest; supplied_sha256 records the exact pre-patch file."
+        }
+      }
+    }
+  ]
+}
